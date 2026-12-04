@@ -49,6 +49,14 @@
           "soal": "data/soal/kelas7/aritmetika-sosial.json",
           "materi": "materi/kelas7-aritmetika-sosial.html",
           "aktif": true
+        },
+        {
+          "kode": "uas-ganjil",
+          "judul": "Latihan UAS Semester Ganjil",
+          "semester": 1,
+          "ringkas": "Paket latihan 90 menit (25 pilihan ganda dan soal isian): Bilangan bulat, perpangkatan, pecahan, dan bentuk aljabar.",
+          "soal": "data/soal/kelas7/uas-ganjil.json",
+          "aktif": true
         }
       ]
     },
@@ -99,6 +107,14 @@
           "ringkas": "Substitusi, eliminasi, dan soal cerita dua variabel.",
           "soal": "data/soal/kelas8/spldv.json",
           "materi": "materi/kelas8-spldv.html",
+          "aktif": true
+        },
+        {
+          "kode": "uas-ganjil",
+          "judul": "Latihan UAS Semester Ganjil",
+          "semester": 1,
+          "ringkas": "Paket latihan 90 menit (25 pilihan ganda dan soal isian): Pola bilangan, relasi dan fungsi, persamaan garis lurus, dan SPLDV.",
+          "soal": "data/soal/kelas8/uas-ganjil.json",
           "aktif": true
         }
       ]
@@ -158,6 +174,14 @@
           "semester": 2,
           "ringkas": "45 soal dari seluruh materi kelas 7-9 untuk memetakan materi yang kuat dan yang masih lemah sebelum Try Out.",
           "soal": "data/soal/kelas9/diagnostik-to.json",
+          "aktif": true
+        },
+        {
+          "kode": "uas-ganjil",
+          "judul": "Latihan UAS Semester Ganjil",
+          "semester": 1,
+          "ringkas": "Paket latihan 90 menit (25 pilihan ganda dan soal isian): Pangkat dan akar, transformasi, peluang, kesebangunan, dan bangun ruang sisi lengkung.",
+          "soal": "data/soal/kelas9/uas-ganjil.json",
           "aktif": true
         }
       ]

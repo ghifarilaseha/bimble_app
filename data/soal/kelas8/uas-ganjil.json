@@ -1,0 +1,559 @@
+{
+  "meta": {
+    "kelas": 8,
+    "semester": 1,
+    "bab": "uas-ganjil",
+    "judul": "Latihan UAS Semester Ganjil",
+    "versi": "2026-12-04",
+    "sumber": "Latihan AAS Ganjil 2026/2027, materi Pola Bilangan, Relasi dan Fungsi, Persamaan Garis Lurus, SPLDV (Modul MGMP SMPN 14 Bandung)"
+  },
+  "terkunci": true,
+  "digembok": "2026-12-04",
+  "soal": [
+    {
+      "id": "ua8-01",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Suku ke-$10$ dari barisan $3, 7, 11, 15, \\dots$ adalah ...",
+      "opsi": {
+        "a": "$39$",
+        "b": "$40$",
+        "c": "$43$",
+        "d": "$36$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U3VrdSBwZXJ0YW1hICQzJCBkYW4gYmVkYSAkNCQ6ICRVX3sxMH0gPSAzICsgOSBcdGltZXMgNCA9IDM5JC4=",
+      "kunci": "aabae8ac37b128760f51f0d60457205930b6d31c10776772c1e24c9ad779b23a"
+    },
+    {
+      "id": "ua8-02",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Dua suku berikutnya dari barisan $2, 6, 18, 54, \\dots$ adalah ...",
+      "opsi": {
+        "a": "$108, 162$",
+        "b": "$162, 486$",
+        "c": "$72, 90$",
+        "d": "$160, 480$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2V0aWFwIHN1a3UgZGlrYWxpa2FuICQzJDogJDU0IFx0aW1lcyAzID0gMTYyJCBkYW4gJDE2MiBcdGltZXMgMyA9IDQ4NiQu",
+      "kunci": "91929d7e7270f8d1da480552ddfe2c3f55c135647b2718ce38e48ac450d822a3"
+    },
+    {
+      "id": "ua8-03",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah pola persegi disusun dari batang korek api yang berjajar ke samping. Satu persegi memerlukan $4$ batang, dan setiap tambahan satu persegi di sampingnya memerlukan $3$ batang lagi. Berapa batang yang diperlukan untuk $20$ persegi berjajar?",
+      "opsi": {
+        "a": "$60$",
+        "b": "$80$",
+        "c": "$61$",
+        "d": "$63$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFVfbiA9IDQgKyAobi0xKSBcdGltZXMgMyA9IDNuICsgMSQuIFVudHVrICRuID0gMjAkOiAkMygyMCkgKyAxID0gNjEkLg==",
+      "kunci": "7b641a9b3305cce8a1f172ead7f9232491206703948ea8efb2ed87032c66a141"
+    },
+    {
+      "id": "ua8-04",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Rumus suku ke-$n$ dari barisan $5, 8, 11, 14, \\dots$ adalah ...",
+      "opsi": {
+        "a": "$n + 3$",
+        "b": "$3n + 2$",
+        "c": "$3n + 5$",
+        "d": "$5n + 3$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "QmVkYSAkMyQsIHNlaGluZ2dhICRVX24gPSA1ICsgKG4tMSkgXHRpbWVzIDMgPSAzbiArIDIkLiBDZWsgJG4gPSAxJDogJDUkLg==",
+      "kunci": "bb4b7af7aaa91b3783130478d0ae4bc583bec2c40a320554e72ff3325b082dbb"
+    },
+    {
+      "id": "ua8-05",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Perhatikan barisan $2, 5, 10, 17, 26, \\dots$ Berapa suku ke-$12$?",
+      "opsi": {
+        "a": "$122$",
+        "b": "$144$",
+        "c": "$132$",
+        "d": "$145$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2V0aWFwIHN1a3Ugc2FtYSBkZW5nYW4gJG5eMiArIDEkICgkMSsxPTIkLCAkNCsxPTUkLCAkOSsxPTEwJCwgLi4uKS4gSmFkaSAkVV97MTJ9ID0gMTQ0ICsgMSA9IDE0NSQu",
+      "kunci": "48d3b3f221f3a99ae4e23f496df21a049cfca95105c5742d75be04fd2e88c195"
+    },
+    {
+      "id": "ua8-06",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Suku ke-$3$ sebuah barisan aritmetika adalah $11$ dan suku ke-$7$ adalah $27$. Berapa suku ke-$20$?",
+      "opsi": {
+        "a": "$79$",
+        "b": "$83$",
+        "c": "$80$",
+        "d": "$75$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFVfNyAtIFVfMyA9IDRiID0gMTYkLCBzZWhpbmdnYSAkYiA9IDQkLiAkVV8zID0gYSArIDJiID0gMTEkIG1lbWJlcmkgJGEgPSAzJC4gJFVfezIwfSA9IDMgKyAxOSBcdGltZXMgNCA9IDc5JC4=",
+      "kunci": "d4b5ff4bb3b164f7fbd60a46d86019587c99affb9b6295135e7552870c3103e7"
+    },
+    {
+      "id": "ua8-07",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Relasi dari $A = \\{2, 3, 4\\}$ ke $B = \\{4, 6, 8, 9\\}$ dinyatakan dengan pasangan berurutan $\\{(2, 4), (3, 6), (4, 8)\\}$. Nama relasi yang tepat adalah ...",
+      "opsi": {
+        "a": "dua kali dari",
+        "b": "kurang dari",
+        "c": "setengah dari",
+        "d": "faktor dari"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDIgPSBcZnJhY3sxfXsyfSBcdGltZXMgNCQsICQzID0gXGZyYWN7MX17Mn0gXHRpbWVzIDYkLCAkNCA9IFxmcmFjezF9ezJ9IFx0aW1lcyA4JC4gSmFkaSByZWxhc2lueWEgInNldGVuZ2FoIGRhcmkiLg==",
+      "kunci": "499290a0aeb5c313bba05514e7ecb3d6abd95d6c788143641a1276efc0eae859"
+    },
+    {
+      "id": "ua8-08",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Diketahui $A = \\{1, 2, 3\\}$ dan $B = \\{a, b, c\\}$. Himpunan pasangan berurutan yang merupakan fungsi dari $A$ ke $B$ adalah ...",
+      "opsi": {
+        "a": "$\\{(1,a), (1,b), (2,c)\\}$",
+        "b": "$\\{(1,a), (2,a), (3,b)\\}$",
+        "c": "$\\{(1,a), (2,b), (2,c)\\}$",
+        "d": "$\\{(1,a), (2,b), (3,c), (3,a)\\}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "RnVuZ3NpIG1lbmdoYXJ1c2thbiBzZXRpYXAgYW5nZ290YSAkQSQgdGVwYXQgc2F0dSBwYXNhbmdhbiBkaSAkQiQuIEhhbnlhIHBpbGloYW4ga2VkdWEgeWFuZyBtZW1lbnVoaTogJDEsIDIsIDMkIG1hc2luZy1tYXNpbmcgbXVuY3VsIHNla2FsaS4gUGlsaWhhbiBsYWluIGFkYSBhbmdnb3RhIHlhbmcgcHVueWEgZHVhIHBhc2FuZ2FuIGF0YXUgdGlkYWsgcHVueWEgcGFzYW5nYW4u",
+      "kunci": "28ef57ba207dcaf531e089ba097fc4c8a20fac2fc919ac2f5a33e4955adf219c"
+    },
+    {
+      "id": "ua8-09",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Diketahui $f(x) = 5 - 2x$. Nilai $f(-3)$ adalah ...",
+      "opsi": {
+        "a": "$-1$",
+        "b": "$11$",
+        "c": "$-11$",
+        "d": "$1$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JGYoLTMpID0gNSAtIDIoLTMpID0gNSArIDYgPSAxMSQu",
+      "kunci": "e9db8d4894aec02e5cb952e70208ccccfc53b76b5a0ac1496656bb62167f8418"
+    },
+    {
+      "id": "ua8-10",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = ax + b$ memenuhi $f(2) = 7$ dan $f(-1) = -2$. Nilai $f(4)$ adalah ...",
+      "opsi": {
+        "a": "$10$",
+        "b": "$11$",
+        "c": "$14$",
+        "d": "$13$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2VsaXNpaDogJDNhID0gOSQgc2VoaW5nZ2EgJGEgPSAzJCwgbGFsdSAkYiA9IDcgLSA2ID0gMSQuICRmKDQpID0gMTIgKyAxID0gMTMkLg==",
+      "kunci": "c08d58e5212ff351c8d76f7fa8ba98dc951e2ec0bd8e1adb3167b23cd2221d2a"
+    },
+    {
+      "id": "ua8-11",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = 2x - 1$ memiliki domain $\\{-1, 0, 1, 2\\}$. Daerah hasilnya adalah ...",
+      "opsi": {
+        "a": "$\\{-3, -1, 1, 3\\}$",
+        "b": "$\\{-1, 0, 1, 2\\}$",
+        "c": "$\\{-3, -1, 0, 1\\}$",
+        "d": "$\\{1, 3, 5, 7\\}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JGYoLTEpID0gLTMkLCAkZigwKSA9IC0xJCwgJGYoMSkgPSAxJCwgJGYoMikgPSAzJC4=",
+      "kunci": "3ac2a1011acc7be5e0f0f6fff960ece9b2dcb35e131e51bae1de11584bcba514"
+    },
+    {
+      "id": "ua8-12",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Tarif taksi dihitung dengan fungsi $f(x) = ax + b$, dengan $x$ adalah jarak dalam km. Perjalanan $5$ km membayar Rp27.000 dan perjalanan $8$ km membayar Rp39.000. Berapa tarif untuk perjalanan $12$ km?",
+      "opsi": {
+        "a": "Rp48.000",
+        "b": "Rp51.000",
+        "c": "Rp55.000",
+        "d": "Rp60.000"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDNhID0gMzkuMDAwIC0gMjcuMDAwID0gMTIuMDAwJCBzZWhpbmdnYSAkYSA9IDQuMDAwJCwgbGFsdSAkYiA9IDI3LjAwMCAtIDIwLjAwMCA9IDcuMDAwJC4gJGYoMTIpID0gNDguMDAwICsgNy4wMDAgPSA1NS4wMDAkLg==",
+      "kunci": "219fa9dc98cf2558b55044c0433c4ca653cd019de00c123448cf2aaa51ff151b"
+    },
+    {
+      "id": "ua8-13",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Gradien garis yang melalui titik $(1, 2)$ dan $(4, 11)$ adalah ...",
+      "opsi": {
+        "a": "$\\frac{1}{3}$",
+        "b": "$3$",
+        "c": "$9$",
+        "d": "$\\frac{13}{5}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JG0gPSBcZnJhY3sxMSAtIDJ9ezQgLSAxfSA9IFxmcmFjezl9ezN9ID0gMyQu",
+      "kunci": "2cadaa0380e5de52187bd876a984040f3b98e504eb84f3a611bad91be61d1660"
+    },
+    {
+      "id": "ua8-14",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Gradien garis $2x + 3y - 6 = 0$ adalah ...",
+      "opsi": {
+        "a": "$\\frac{2}{3}$",
+        "b": "$-\\frac{3}{2}$",
+        "c": "$\\frac{3}{2}$",
+        "d": "$-\\frac{2}{3}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDN5ID0gLTJ4ICsgNiQgc2VoaW5nZ2EgJHkgPSAtXGZyYWN7Mn17M314ICsgMiQuIEdyYWRpZW5ueWEgJC1cZnJhY3syfXszfSQu",
+      "kunci": "cef762bbd145c3f853f01b49ab55c3c43a8e682c1f13a7916c5bbd9e2e535ff2"
+    },
+    {
+      "id": "ua8-15",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Persamaan garis yang melalui titik $(2, -1)$ dengan gradien $3$ adalah ...",
+      "opsi": {
+        "a": "$y = 3x - 7$",
+        "b": "$y = 3x + 7$",
+        "c": "$y = 3x - 5$",
+        "d": "$y = -3x + 5$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JHkgLSAoLTEpID0gMyh4IC0gMikkIHNlaGluZ2dhICR5ICsgMSA9IDN4IC0gNiQgZGFuICR5ID0gM3ggLSA3JC4=",
+      "kunci": "b03db21619d6a8d265b2e29901e4f2b50c3308783b812d798863728338e2165a"
+    },
+    {
+      "id": "ua8-16",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Persamaan garis yang sejajar dengan $y = 2x + 5$ dan melalui titik $(1, 4)$ adalah ...",
+      "opsi": {
+        "a": "$y = 2x + 4$",
+        "b": "$y = -\\frac{1}{2}x + 4\\frac{1}{2}$",
+        "c": "$y = 2x + 2$",
+        "d": "$y = 2x - 2$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "R3JhZGllbiBzZWphamFyIHNhbWEsICRtID0gMiQuICR5IC0gNCA9IDIoeCAtIDEpJCBzZWhpbmdnYSAkeSA9IDJ4ICsgMiQu",
+      "kunci": "06fdc2612ebae9761a7f5fa6d28283d95accb599429fd5fd2aa009667261215b"
+    },
+    {
+      "id": "ua8-17",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Persamaan garis yang tegak lurus dengan garis $3x - y = 4$ dan melalui titik $(3, 1)$ adalah ...",
+      "opsi": {
+        "a": "$x + 3y = 6$",
+        "b": "$3x + y = 10$",
+        "c": "$x - 3y = 0$",
+        "d": "$x + 3y = 3$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "R2FyaXMgJDN4IC0geSA9IDQkIGJlcmdyYWRpZW4gJDMkLCBqYWRpIGdyYWRpZW4gdGVnYWsgbHVydXNueWEgJC1cZnJhY3sxfXszfSQuICR5IC0gMSA9IC1cZnJhY3sxfXszfSh4IC0gMykkIHNlaGluZ2dhICQzeSAtIDMgPSAteCArIDMkIGRhbiAkeCArIDN5ID0gNiQu",
+      "kunci": "e3fe64ab5ba07c1240dd347b182e5af1cfe52e74ff0e8d93ac2191d80e6e2901"
+    },
+    {
+      "id": "ua8-18",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik potong garis $2x - 5y = 10$ dengan sumbu $x$ dan sumbu $y$ berturut-turut adalah ...",
+      "opsi": {
+        "a": "$(5, 0)$ dan $(0, 2)$",
+        "b": "$(-5, 0)$ dan $(0, 2)$",
+        "c": "$(5, 0)$ dan $(0, -2)$",
+        "d": "$(2, 0)$ dan $(0, -5)$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U3VtYnUgJHgkICgkeSA9IDAkKTogJDJ4ID0gMTAkIHNlaGluZ2dhICR4ID0gNSQuIFN1bWJ1ICR5JCAoJHggPSAwJCk6ICQtNXkgPSAxMCQgc2VoaW5nZ2EgJHkgPSAtMiQu",
+      "kunci": "d06f29e5981900fdae8f5cb7245d164cba1de2f7f1b82c23332d4171d7c9a961"
+    },
+    {
+      "id": "ua8-19",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik $(2, 3)$, $(4, 7)$, dan $(k, 15)$ terletak pada satu garis lurus. Nilai $k$ adalah ...",
+      "opsi": {
+        "a": "$6$",
+        "b": "$7$",
+        "c": "$8$",
+        "d": "$9$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "R3JhZGllbiAkXGZyYWN7NyAtIDN9ezQgLSAyfSA9IDIkLiBHYXJpc255YSAkeSAtIDMgPSAyKHggLSAyKSQgc2VoaW5nZ2EgJHkgPSAyeCAtIDEkLiBVbnR1ayAkeSA9IDE1JDogJDJrIC0gMSA9IDE1JCBzZWhpbmdnYSAkayA9IDgkLg==",
+      "kunci": "deb9cb1a17b6eb91ee06e598203eca7dc27408ffeaa64c4f533ec68a27bd1c8f"
+    },
+    {
+      "id": "ua8-20",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Penyelesaian sistem $x + y = 7$ dan $x - y = 3$ adalah $x$ dan $y$. Nilai $x \\cdot y$ adalah ...",
+      "opsi": {
+        "a": "$10$",
+        "b": "$21$",
+        "c": "$12$",
+        "d": "$4$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "RGlqdW1sYWhrYW46ICQyeCA9IDEwJCBzZWhpbmdnYSAkeCA9IDUkIGRhbiAkeSA9IDIkLiBNYWthICR4IFxjZG90IHkgPSAxMCQu",
+      "kunci": "a3926f1ebab35a197019fac9b7c54080e396b609111c296f5098ad6134053747"
+    },
+    {
+      "id": "ua8-21",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Penyelesaian sistem $2x + 3y = 12$ dan $x - 2y = -1$ adalah $x$ dan $y$. Nilai $4x - y$ adalah ...",
+      "opsi": {
+        "a": "$8$",
+        "b": "$10$",
+        "c": "$12$",
+        "d": "$14$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "RGFyaSBwZXJzYW1hYW4ga2VkdWEgJHggPSAyeSAtIDEkLiBTdWJzdGl0dXNpOiAkNHkgLSAyICsgM3kgPSAxMiQgc2VoaW5nZ2EgJHkgPSAyJCBkYW4gJHggPSAzJC4gJDR4IC0geSA9IDEyIC0gMiA9IDEwJC4=",
+      "kunci": "43eb447957bdb7e37a9ee8b5bb5eecdd419aae04423383ade5eaf8d9160c8473"
+    },
+    {
+      "id": "ua8-22",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Harga $2$ buku dan $3$ pensil adalah Rp19.000. Harga $3$ buku dan $1$ pensil adalah Rp18.000. Berapa harga $1$ buku dan $2$ pensil?",
+      "opsi": {
+        "a": "Rp10.000",
+        "b": "Rp11.000",
+        "c": "Rp13.000",
+        "d": "Rp8.000"
+      },
+      "acakOpsi": true,
+      "pembahasan": "RGFyaSBwZXJzYW1hYW4ga2VkdWEgJHAgPSAxOC4wMDAgLSAzYiQuIFN1YnN0aXR1c2k6ICQyYiArIDU0LjAwMCAtIDliID0gMTkuMDAwJCBzZWhpbmdnYSAkYiA9IDUuMDAwJCBkYW4gJHAgPSAzLjAwMCQuIEphZGkgJDUuMDAwICsgMigzLjAwMCkgPSAxMS4wMDAkLg==",
+      "kunci": "fff7c912e3293fad1ebe760aae7fb35a356c7431bc30433b9a20912a9f987796"
+    },
+    {
+      "id": "ua8-23",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Jumlah dua bilangan adalah $40$ dan selisihnya $12$. Hasil kali kedua bilangan itu adalah ...",
+      "opsi": {
+        "a": "$280$",
+        "b": "$336$",
+        "c": "$364$",
+        "d": "$400$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "QmlsYW5nYW5ueWEgJFxmcmFjezQwICsgMTJ9ezJ9ID0gMjYkIGRhbiAkXGZyYWN7NDAgLSAxMn17Mn0gPSAxNCQuIEhhc2lsIGthbGkgJDI2IFx0aW1lcyAxNCA9IDM2NCQu",
+      "kunci": "6bab89fc29c296ab69ee08d09fc7f1bc0ff3f26477117b5ffdae5a60284233dc"
+    },
+    {
+      "id": "ua8-24",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Tarif parkir motor Rp2.000 dan mobil Rp5.000. Pada suatu hari ada $50$ kendaraan yang parkir dengan total pendapatan Rp157.000. Berapa banyak motor yang parkir?",
+      "opsi": {
+        "a": "$19$",
+        "b": "$25$",
+        "c": "$33$",
+        "d": "$31$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JG0gKyBjID0gNTAkIGRhbiAkMm0gKyA1YyA9IDE1NyQuIERhcmkgeWFuZyBwZXJ0YW1hIGRpa2FsaSAkMiQ6ICQybSArIDJjID0gMTAwJC4gU2VsaXNpaDogJDNjID0gNTckIHNlaGluZ2dhICRjID0gMTkkIGRhbiAkbSA9IDMxJC4=",
+      "kunci": "8145b6da094559170cb3f81b5ac89a7baeb8e39fa2846e3b612a8950e033b0b9"
+    },
+    {
+      "id": "ua8-25",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Lima tahun yang lalu, umur ayah $7$ kali umur anaknya. Lima tahun yang akan datang, umur ayah $3$ kali umur anaknya. Berapa jumlah umur mereka sekarang?",
+      "opsi": {
+        "a": "$40$ tahun",
+        "b": "$45$ tahun",
+        "c": "$60$ tahun",
+        "d": "$50$ tahun"
+      },
+      "acakOpsi": true,
+      "pembahasan": "TWlzYWwgdW11ciBheWFoICRBJCBkYW4gYW5hayAkQiQ6ICRBIC0gNSA9IDcoQiAtIDUpJCBkYW4gJEEgKyA1ID0gMyhCICsgNSkkLiBEYXJpIGtlZHVhbnlhICRBID0gN0IgLSAzMCQgZGFuICRBID0gM0IgKyAxMCQsIHNlaGluZ2dhICQ0QiA9IDQwJCwgJEIgPSAxMCQsICRBID0gNDAkLiBKdW1sYWhueWEgJDUwJCB0YWh1bi4=",
+      "kunci": "1aace8e1a701e2978704e28cba60a05fa65fdf9841224c4222fa1e21911b0f13"
+    },
+    {
+      "id": "ua8-26a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Bola-bola disusun membentuk segitiga: pola ke-$1$ terdiri dari $1$ bola, pola ke-$2$ dari $3$ bola, pola ke-$3$ dari $6$ bola, dan pola ke-$4$ dari $10$ bola. Banyak bola pada pola ke-$6$ adalah ...",
+      "pembahasan": "U2VsaXNpaCBhbnRhciBwb2xhIGJlcnRhbWJhaCAkMSQgc2V0aWFwIGthbGk6ICQrMiwgKzMsICs0LCArNSwgKzYkLiBQb2xhIGtlLSQ1JCAkPSAxNSQgZGFuIHBvbGEga2UtJDYkICQ9IDIxJC4=",
+      "kunci": [
+        "5b0489ae98689be056c13d093843b29f72435f2b88ee94bb23d3c89f0b5ab6fc"
+      ]
+    },
+    {
+      "id": "ua8-26b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Pada pola bola berbentuk segitiga ($1, 3, 6, 10, \\dots$), rumus banyak bola pola ke-$n$ adalah $\\frac{n(n+1)}{2}$. Banyak bola pada pola ke-$20$ adalah ...",
+      "pembahasan": "JFxmcmFjezIwIFx0aW1lcyAyMX17Mn0gPSAyMTAkLg==",
+      "kunci": [
+        "092f4fa28146c252abb550d6e6dd9167fb92c1f3b7184c74ee058826d2b22844"
+      ]
+    },
+    {
+      "id": "ua8-27a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = 3x - 4$ memiliki domain $\\{-1, 0, 1, 2, 3\\}$. Jumlah semua anggota daerah hasilnya adalah ...",
+      "pembahasan": "JGYoLTEpID0gLTckLCAkZigwKSA9IC00JCwgJGYoMSkgPSAtMSQsICRmKDIpID0gMiQsICRmKDMpID0gNSQuIEp1bWxhaG55YSAkLTcgLSA0IC0gMSArIDIgKyA1ID0gLTUkLg==",
+      "kunci": [
+        "c60d4b2382dde124e55fd8d28aadac85fde1ffbeb89866d86977a4573c53b4bf"
+      ]
+    },
+    {
+      "id": "ua8-27b",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = 3x - 4$. Jika $f(a) = 20$, nilai $a$ adalah ...",
+      "pembahasan": "JDNhIC0gNCA9IDIwJCBzZWhpbmdnYSAkM2EgPSAyNCQgZGFuICRhID0gOCQu",
+      "kunci": [
+        "71155ddf7d2e6e5fb56edd911667ed30949ca687fd5c1258870a2c3ef4e9a70d"
+      ]
+    },
+    {
+      "id": "ua8-28a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $k$ melalui titik $A(-2, 5)$ dan $B(4, -4)$. Gradien garis $k$ adalah ... (tulis sebagai pecahan, contoh 2/3, atau desimal)",
+      "pembahasan": "JG0gPSBcZnJhY3stNCAtIDV9ezQgLSAoLTIpfSA9IFxmcmFjey05fXs2fSA9IC1cZnJhY3szfXsyfSQu",
+      "kunci": [
+        "abbf2938556b0efe933fbe598f005f924c669367c786205ca6b7dd982a06b4c0",
+        "4ff0b4e1424048ac0e2b5bc32f0848c63787fb26b12c10601da64ceaabba808d"
+      ]
+    },
+    {
+      "id": "ua8-28b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $k$ melalui titik $A(-2, 5)$ dan $B(4, -4)$ (gradien $-\\frac{3}{2}$). Garis $k$ memotong sumbu $y$ di titik $(0, c)$. Nilai $c$ adalah ...",
+      "pembahasan": "JHkgLSA1ID0gLVxmcmFjezN9ezJ9KHggKyAyKSQuIFVudHVrICR4ID0gMCQ6ICR5ID0gNSAtIDMgPSAyJC4gKFBlcnNhbWFhbiBnYXJpc255YSAkM3ggKyAyeSA9IDQkLik=",
+      "kunci": [
+        "f2c0e11932819739fed662d18c79bdc0eb86aa48fc448ddc519e5adbd5d663ec"
+      ]
+    },
+    {
+      "id": "ua8-28c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $l$ tegak lurus garis $k$ (bergradien $-\\frac{3}{2}$) dan melalui titik potong garis $k$ dengan sumbu $y$, yaitu $(0, 2)$. Gradien garis $l$ adalah ... (tulis sebagai pecahan, contoh 2/3, atau desimal)",
+      "pembahasan": "RHVhIGdhcmlzIHRlZ2FrIGx1cnVzOiAkbV9rIFxjZG90IG1fbCA9IC0xJC4gTWFrYSAkbV9sID0gXGZyYWN7Mn17M30kLiAoUGVyc2FtYWFuIGdhcmlzICRsJDogJDJ4IC0gM3kgPSAtNiQuKQ==",
+      "kunci": [
+        "b8d7bfc346b145a8609c18bdfc85c14f6070b4fee284e0c75ce96218eed97501"
+      ]
+    },
+    {
+      "id": "ua8-29a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Harga tiket $3$ orang dewasa dan $2$ anak adalah Rp140.000. Harga tiket $2$ orang dewasa dan $4$ anak adalah Rp120.000. Harga $1$ tiket dewasa (dalam rupiah) adalah ...",
+      "pembahasan": "TW9kZWw6ICQzZCArIDJhID0gMTQwLjAwMCQgZGFuICQyZCArIDRhID0gMTIwLjAwMCQuIFBlcnNhbWFhbiBwZXJ0YW1hIGRpa2FsaSAkMiQ6ICQ2ZCArIDRhID0gMjgwLjAwMCQuIERpa3VyYW5naSBwZXJzYW1hYW4ga2VkdWE6ICQ0ZCA9IDE2MC4wMDAkIHNlaGluZ2dhICRkID0gNDAuMDAwJC4=",
+      "kunci": [
+        "08332847914a60d082b92b897f5f8c80ea24527698047a23c0e9863fc26c6f1c"
+      ]
+    },
+    {
+      "id": "ua8-29b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Harga tiket $3$ orang dewasa dan $2$ anak adalah Rp140.000. Harga tiket $2$ orang dewasa dan $4$ anak adalah Rp120.000. Harga $1$ tiket anak (dalam rupiah) adalah ...",
+      "pembahasan": "RGFyaSBzb2FsIHNlYmVsdW1ueWEgJGQgPSA0MC4wMDAkLiBNYWthICQzKDQwLjAwMCkgKyAyYSA9IDE0MC4wMDAkIHNlaGluZ2dhICQyYSA9IDIwLjAwMCQgZGFuICRhID0gMTAuMDAwJC4=",
+      "kunci": [
+        "0dfdfa74f9713397f4f3b2ccfd3cb6c3efa226418117a658eb54070e363d5d70"
+      ]
+    },
+    {
+      "id": "ua8-29c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Harga satu tiket dewasa Rp40.000 dan satu tiket anak Rp10.000. Sebuah keluarga terdiri dari $2$ orang dewasa dan $3$ anak. Biaya yang harus dibayar (dalam rupiah) adalah ...",
+      "pembahasan": "JDIoNDAuMDAwKSArIDMoMTAuMDAwKSA9IDgwLjAwMCArIDMwLjAwMCA9IDExMC4wMDAkLg==",
+      "kunci": [
+        "b92a9c31332d7770d68329db46877b8a415cbb99dbab7678d682d79843b15e16"
+      ]
+    },
+    {
+      "id": "ua8-30a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $2x + y = 8$ dan $x - y = 1$ berpotongan di titik $P$. Hasil kali absis dan ordinat titik $P$ adalah ...",
+      "pembahasan": "RGlqdW1sYWhrYW46ICQzeCA9IDkkIHNlaGluZ2dhICR4ID0gMyQsIGxhbHUgJHkgPSAyJC4gJFAoMywgMikkIGRhbiBoYXNpbCBrYWxpbnlhICQzIFx0aW1lcyAyID0gNiQu",
+      "kunci": [
+        "148bbc42449cf0581bdc3c3374b41ef6279c85479141610832b9126d4c8f38f6"
+      ]
+    },
+    {
+      "id": "ua8-30b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis melalui titik $P(3, 2)$ dan sejajar dengan $y = -x + 4$. Garis itu memotong sumbu $x$ di titik $(a, 0)$. Nilai $a$ adalah ...",
+      "pembahasan": "R3JhZGllbiBzZWphamFyICRtID0gLTEkLiAkeSAtIDIgPSAtKHggLSAzKSQgc2VoaW5nZ2EgJHkgPSAteCArIDUkLiBVbnR1ayAkeSA9IDAkOiAkeCA9IDUkLg==",
+      "kunci": [
+        "9015ace0c427a8468d46cd53877db81fa6c3e9b90bdfda84bab7babb97c45b33"
+      ]
+    },
+    {
+      "id": "ua8-30c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $y = -x + 5$ membentuk segitiga bersama kedua sumbu koordinat. Luas segitiga itu (dalam satuan luas) adalah ... (boleh ditulis desimal atau pecahan)",
+      "pembahasan": "TWVtb3Rvbmcgc3VtYnUgJHgkIGRpICQoNSwgMCkkIGRhbiBzdW1idSAkeSQgZGkgJCgwLCA1KSQuIEx1YXMgJD0gXGZyYWN7MX17Mn0gXHRpbWVzIDUgXHRpbWVzIDUgPSAxMnssfTUkLg==",
+      "kunci": [
+        "e63e5048bc90fb94abea0ca25d44241ad00aa2abe271cf4ff01f961798b062d1",
+        "1e9bbc3cdd6172d08fb572e9f96f2cb038c83f2ad779f2238966b93837782255"
+      ]
+    }
+  ]
+}

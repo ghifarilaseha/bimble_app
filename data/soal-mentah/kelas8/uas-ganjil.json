@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "kelas": 8,
+    "semester": 1,
+    "bab": "uas-ganjil",
+    "judul": "Latihan UAS Semester Ganjil",
+    "versi": "2026-12-04",
+    "sumber": "Latihan AAS Ganjil 2026/2027, materi Pola Bilangan, Relasi dan Fungsi, Persamaan Garis Lurus, SPLDV (Modul MGMP SMPN 14 Bandung)"
+  },
+  "soal": [
+    {
+      "id": "ua8-01",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Suku ke-$10$ dari barisan $3, 7, 11, 15, \\dots$ adalah ...",
+      "opsi": {
+        "a": "$39$",
+        "b": "$40$",
+        "c": "$43$",
+        "d": "$36$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "Suku pertama $3$ dan beda $4$: $U_{10} = 3 + 9 \\times 4 = 39$."
+    },
+    {
+      "id": "ua8-02",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Dua suku berikutnya dari barisan $2, 6, 18, 54, \\dots$ adalah ...",
+      "opsi": {
+        "a": "$108, 162$",
+        "b": "$162, 486$",
+        "c": "$72, 90$",
+        "d": "$160, 480$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "Setiap suku dikalikan $3$: $54 \\times 3 = 162$ dan $162 \\times 3 = 486$."
+    },
+    {
+      "id": "ua8-03",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah pola persegi disusun dari batang korek api yang berjajar ke samping. Satu persegi memerlukan $4$ batang, dan setiap tambahan satu persegi di sampingnya memerlukan $3$ batang lagi. Berapa batang yang diperlukan untuk $20$ persegi berjajar?",
+      "opsi": {
+        "a": "$60$",
+        "b": "$80$",
+        "c": "$61$",
+        "d": "$63$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "$U_n = 4 + (n-1) \\times 3 = 3n + 1$. Untuk $n = 20$: $3(20) + 1 = 61$."
+    },
+    {
+      "id": "ua8-04",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Rumus suku ke-$n$ dari barisan $5, 8, 11, 14, \\dots$ adalah ...",
+      "opsi": {
+        "a": "$n + 3$",
+        "b": "$3n + 2$",
+        "c": "$3n + 5$",
+        "d": "$5n + 3$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "Beda $3$, sehingga $U_n = 5 + (n-1) \\times 3 = 3n + 2$. Cek $n = 1$: $5$."
+    },
+    {
+      "id": "ua8-05",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Perhatikan barisan $2, 5, 10, 17, 26, \\dots$ Berapa suku ke-$12$?",
+      "opsi": {
+        "a": "$122$",
+        "b": "$144$",
+        "c": "$132$",
+        "d": "$145$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Setiap suku sama dengan $n^2 + 1$ ($1+1=2$, $4+1=5$, $9+1=10$, ...). Jadi $U_{12} = 144 + 1 = 145$."
+    },
+    {
+      "id": "ua8-06",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Suku ke-$3$ sebuah barisan aritmetika adalah $11$ dan suku ke-$7$ adalah $27$. Berapa suku ke-$20$?",
+      "opsi": {
+        "a": "$79$",
+        "b": "$83$",
+        "c": "$80$",
+        "d": "$75$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$U_7 - U_3 = 4b = 16$, sehingga $b = 4$. $U_3 = a + 2b = 11$ memberi $a = 3$. $U_{20} = 3 + 19 \\times 4 = 79$."
+    },
+    {
+      "id": "ua8-07",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Relasi dari $A = \\{2, 3, 4\\}$ ke $B = \\{4, 6, 8, 9\\}$ dinyatakan dengan pasangan berurutan $\\{(2, 4), (3, 6), (4, 8)\\}$. Nama relasi yang tepat adalah ...",
+      "opsi": {
+        "a": "dua kali dari",
+        "b": "kurang dari",
+        "c": "setengah dari",
+        "d": "faktor dari"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "$2 = \\frac{1}{2} \\times 4$, $3 = \\frac{1}{2} \\times 6$, $4 = \\frac{1}{2} \\times 8$. Jadi relasinya \"setengah dari\"."
+    },
+    {
+      "id": "ua8-08",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Diketahui $A = \\{1, 2, 3\\}$ dan $B = \\{a, b, c\\}$. Himpunan pasangan berurutan yang merupakan fungsi dari $A$ ke $B$ adalah ...",
+      "opsi": {
+        "a": "$\\{(1,a), (1,b), (2,c)\\}$",
+        "b": "$\\{(1,a), (2,a), (3,b)\\}$",
+        "c": "$\\{(1,a), (2,b), (2,c)\\}$",
+        "d": "$\\{(1,a), (2,b), (3,c), (3,a)\\}$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "Fungsi mengharuskan setiap anggota $A$ tepat satu pasangan di $B$. Hanya pilihan kedua yang memenuhi: $1, 2, 3$ masing-masing muncul sekali. Pilihan lain ada anggota yang punya dua pasangan atau tidak punya pasangan."
+    },
+    {
+      "id": "ua8-09",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Diketahui $f(x) = 5 - 2x$. Nilai $f(-3)$ adalah ...",
+      "opsi": {
+        "a": "$-1$",
+        "b": "$11$",
+        "c": "$-11$",
+        "d": "$1$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "$f(-3) = 5 - 2(-3) = 5 + 6 = 11$."
+    },
+    {
+      "id": "ua8-10",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = ax + b$ memenuhi $f(2) = 7$ dan $f(-1) = -2$. Nilai $f(4)$ adalah ...",
+      "opsi": {
+        "a": "$10$",
+        "b": "$11$",
+        "c": "$14$",
+        "d": "$13$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Selisih: $3a = 9$ sehingga $a = 3$, lalu $b = 7 - 6 = 1$. $f(4) = 12 + 1 = 13$."
+    },
+    {
+      "id": "ua8-11",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = 2x - 1$ memiliki domain $\\{-1, 0, 1, 2\\}$. Daerah hasilnya adalah ...",
+      "opsi": {
+        "a": "$\\{-3, -1, 1, 3\\}$",
+        "b": "$\\{-1, 0, 1, 2\\}$",
+        "c": "$\\{-3, -1, 0, 1\\}$",
+        "d": "$\\{1, 3, 5, 7\\}$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$f(-1) = -3$, $f(0) = -1$, $f(1) = 1$, $f(2) = 3$."
+    },
+    {
+      "id": "ua8-12",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Tarif taksi dihitung dengan fungsi $f(x) = ax + b$, dengan $x$ adalah jarak dalam km. Perjalanan $5$ km membayar Rp27.000 dan perjalanan $8$ km membayar Rp39.000. Berapa tarif untuk perjalanan $12$ km?",
+      "opsi": {
+        "a": "Rp48.000",
+        "b": "Rp51.000",
+        "c": "Rp55.000",
+        "d": "Rp60.000"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "$3a = 39.000 - 27.000 = 12.000$ sehingga $a = 4.000$, lalu $b = 27.000 - 20.000 = 7.000$. $f(12) = 48.000 + 7.000 = 55.000$."
+    },
+    {
+      "id": "ua8-13",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Gradien garis yang melalui titik $(1, 2)$ dan $(4, 11)$ adalah ...",
+      "opsi": {
+        "a": "$\\frac{1}{3}$",
+        "b": "$3$",
+        "c": "$9$",
+        "d": "$\\frac{13}{5}$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "$m = \\frac{11 - 2}{4 - 1} = \\frac{9}{3} = 3$."
+    },
+    {
+      "id": "ua8-14",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Gradien garis $2x + 3y - 6 = 0$ adalah ...",
+      "opsi": {
+        "a": "$\\frac{2}{3}$",
+        "b": "$-\\frac{3}{2}$",
+        "c": "$\\frac{3}{2}$",
+        "d": "$-\\frac{2}{3}$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "$3y = -2x + 6$ sehingga $y = -\\frac{2}{3}x + 2$. Gradiennya $-\\frac{2}{3}$."
+    },
+    {
+      "id": "ua8-15",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Persamaan garis yang melalui titik $(2, -1)$ dengan gradien $3$ adalah ...",
+      "opsi": {
+        "a": "$y = 3x - 7$",
+        "b": "$y = 3x + 7$",
+        "c": "$y = 3x - 5$",
+        "d": "$y = -3x + 5$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$y - (-1) = 3(x - 2)$ sehingga $y + 1 = 3x - 6$ dan $y = 3x - 7$."
+    },
+    {
+      "id": "ua8-16",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Persamaan garis yang sejajar dengan $y = 2x + 5$ dan melalui titik $(1, 4)$ adalah ...",
+      "opsi": {
+        "a": "$y = 2x + 4$",
+        "b": "$y = -\\frac{1}{2}x + 4\\frac{1}{2}$",
+        "c": "$y = 2x + 2$",
+        "d": "$y = 2x - 2$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "Gradien sejajar sama, $m = 2$. $y - 4 = 2(x - 1)$ sehingga $y = 2x + 2$."
+    },
+    {
+      "id": "ua8-17",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Persamaan garis yang tegak lurus dengan garis $3x - y = 4$ dan melalui titik $(3, 1)$ adalah ...",
+      "opsi": {
+        "a": "$x + 3y = 6$",
+        "b": "$3x + y = 10$",
+        "c": "$x - 3y = 0$",
+        "d": "$x + 3y = 3$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "Garis $3x - y = 4$ bergradien $3$, jadi gradien tegak lurusnya $-\\frac{1}{3}$. $y - 1 = -\\frac{1}{3}(x - 3)$ sehingga $3y - 3 = -x + 3$ dan $x + 3y = 6$."
+    },
+    {
+      "id": "ua8-18",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik potong garis $2x - 5y = 10$ dengan sumbu $x$ dan sumbu $y$ berturut-turut adalah ...",
+      "opsi": {
+        "a": "$(5, 0)$ dan $(0, 2)$",
+        "b": "$(-5, 0)$ dan $(0, 2)$",
+        "c": "$(5, 0)$ dan $(0, -2)$",
+        "d": "$(2, 0)$ dan $(0, -5)$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "Sumbu $x$ ($y = 0$): $2x = 10$ sehingga $x = 5$. Sumbu $y$ ($x = 0$): $-5y = 10$ sehingga $y = -2$."
+    },
+    {
+      "id": "ua8-19",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik $(2, 3)$, $(4, 7)$, dan $(k, 15)$ terletak pada satu garis lurus. Nilai $k$ adalah ...",
+      "opsi": {
+        "a": "$6$",
+        "b": "$7$",
+        "c": "$8$",
+        "d": "$9$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "Gradien $\\frac{7 - 3}{4 - 2} = 2$. Garisnya $y - 3 = 2(x - 2)$ sehingga $y = 2x - 1$. Untuk $y = 15$: $2k - 1 = 15$ sehingga $k = 8$."
+    },
+    {
+      "id": "ua8-20",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Penyelesaian sistem $x + y = 7$ dan $x - y = 3$ adalah $x$ dan $y$. Nilai $x \\cdot y$ adalah ...",
+      "opsi": {
+        "a": "$10$",
+        "b": "$21$",
+        "c": "$12$",
+        "d": "$4$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "Dijumlahkan: $2x = 10$ sehingga $x = 5$ dan $y = 2$. Maka $x \\cdot y = 10$."
+    },
+    {
+      "id": "ua8-21",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Penyelesaian sistem $2x + 3y = 12$ dan $x - 2y = -1$ adalah $x$ dan $y$. Nilai $4x - y$ adalah ...",
+      "opsi": {
+        "a": "$8$",
+        "b": "$10$",
+        "c": "$12$",
+        "d": "$14$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "Dari persamaan kedua $x = 2y - 1$. Substitusi: $4y - 2 + 3y = 12$ sehingga $y = 2$ dan $x = 3$. $4x - y = 12 - 2 = 10$."
+    },
+    {
+      "id": "ua8-22",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Harga $2$ buku dan $3$ pensil adalah Rp19.000. Harga $3$ buku dan $1$ pensil adalah Rp18.000. Berapa harga $1$ buku dan $2$ pensil?",
+      "opsi": {
+        "a": "Rp10.000",
+        "b": "Rp11.000",
+        "c": "Rp13.000",
+        "d": "Rp8.000"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "Dari persamaan kedua $p = 18.000 - 3b$. Substitusi: $2b + 54.000 - 9b = 19.000$ sehingga $b = 5.000$ dan $p = 3.000$. Jadi $5.000 + 2(3.000) = 11.000$."
+    },
+    {
+      "id": "ua8-23",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Jumlah dua bilangan adalah $40$ dan selisihnya $12$. Hasil kali kedua bilangan itu adalah ...",
+      "opsi": {
+        "a": "$280$",
+        "b": "$336$",
+        "c": "$364$",
+        "d": "$400$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "Bilangannya $\\frac{40 + 12}{2} = 26$ dan $\\frac{40 - 12}{2} = 14$. Hasil kali $26 \\times 14 = 364$."
+    },
+    {
+      "id": "ua8-24",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Tarif parkir motor Rp2.000 dan mobil Rp5.000. Pada suatu hari ada $50$ kendaraan yang parkir dengan total pendapatan Rp157.000. Berapa banyak motor yang parkir?",
+      "opsi": {
+        "a": "$19$",
+        "b": "$25$",
+        "c": "$33$",
+        "d": "$31$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "$m + c = 50$ dan $2m + 5c = 157$. Dari yang pertama dikali $2$: $2m + 2c = 100$. Selisih: $3c = 57$ sehingga $c = 19$ dan $m = 31$."
+    },
+    {
+      "id": "ua8-25",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Lima tahun yang lalu, umur ayah $7$ kali umur anaknya. Lima tahun yang akan datang, umur ayah $3$ kali umur anaknya. Berapa jumlah umur mereka sekarang?",
+      "opsi": {
+        "a": "$40$ tahun",
+        "b": "$45$ tahun",
+        "c": "$60$ tahun",
+        "d": "$50$ tahun"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Misal umur ayah $A$ dan anak $B$: $A - 5 = 7(B - 5)$ dan $A + 5 = 3(B + 5)$. Dari keduanya $A = 7B - 30$ dan $A = 3B + 10$, sehingga $4B = 40$, $B = 10$, $A = 40$. Jumlahnya $50$ tahun."
+    },
+    {
+      "id": "ua8-26a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Bola-bola disusun membentuk segitiga: pola ke-$1$ terdiri dari $1$ bola, pola ke-$2$ dari $3$ bola, pola ke-$3$ dari $6$ bola, dan pola ke-$4$ dari $10$ bola. Banyak bola pada pola ke-$6$ adalah ...",
+      "jawaban": [
+        "21"
+      ],
+      "pembahasan": "Selisih antar pola bertambah $1$ setiap kali: $+2, +3, +4, +5, +6$. Pola ke-$5$ $= 15$ dan pola ke-$6$ $= 21$."
+    },
+    {
+      "id": "ua8-26b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Pada pola bola berbentuk segitiga ($1, 3, 6, 10, \\dots$), rumus banyak bola pola ke-$n$ adalah $\\frac{n(n+1)}{2}$. Banyak bola pada pola ke-$20$ adalah ...",
+      "jawaban": [
+        "210"
+      ],
+      "pembahasan": "$\\frac{20 \\times 21}{2} = 210$."
+    },
+    {
+      "id": "ua8-27a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = 3x - 4$ memiliki domain $\\{-1, 0, 1, 2, 3\\}$. Jumlah semua anggota daerah hasilnya adalah ...",
+      "jawaban": [
+        "-5"
+      ],
+      "pembahasan": "$f(-1) = -7$, $f(0) = -4$, $f(1) = -1$, $f(2) = 2$, $f(3) = 5$. Jumlahnya $-7 - 4 - 1 + 2 + 5 = -5$."
+    },
+    {
+      "id": "ua8-27b",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Fungsi $f(x) = 3x - 4$. Jika $f(a) = 20$, nilai $a$ adalah ...",
+      "jawaban": [
+        "8"
+      ],
+      "pembahasan": "$3a - 4 = 20$ sehingga $3a = 24$ dan $a = 8$."
+    },
+    {
+      "id": "ua8-28a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $k$ melalui titik $A(-2, 5)$ dan $B(4, -4)$. Gradien garis $k$ adalah ... (tulis sebagai pecahan, contoh 2/3, atau desimal)",
+      "jawaban": [
+        "-3/2",
+        "-1,5"
+      ],
+      "pembahasan": "$m = \\frac{-4 - 5}{4 - (-2)} = \\frac{-9}{6} = -\\frac{3}{2}$."
+    },
+    {
+      "id": "ua8-28b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $k$ melalui titik $A(-2, 5)$ dan $B(4, -4)$ (gradien $-\\frac{3}{2}$). Garis $k$ memotong sumbu $y$ di titik $(0, c)$. Nilai $c$ adalah ...",
+      "jawaban": [
+        "2"
+      ],
+      "pembahasan": "$y - 5 = -\\frac{3}{2}(x + 2)$. Untuk $x = 0$: $y = 5 - 3 = 2$. (Persamaan garisnya $3x + 2y = 4$.)"
+    },
+    {
+      "id": "ua8-28c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $l$ tegak lurus garis $k$ (bergradien $-\\frac{3}{2}$) dan melalui titik potong garis $k$ dengan sumbu $y$, yaitu $(0, 2)$. Gradien garis $l$ adalah ... (tulis sebagai pecahan, contoh 2/3, atau desimal)",
+      "jawaban": [
+        "2/3"
+      ],
+      "pembahasan": "Dua garis tegak lurus: $m_k \\cdot m_l = -1$. Maka $m_l = \\frac{2}{3}$. (Persamaan garis $l$: $2x - 3y = -6$.)"
+    },
+    {
+      "id": "ua8-29a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Harga tiket $3$ orang dewasa dan $2$ anak adalah Rp140.000. Harga tiket $2$ orang dewasa dan $4$ anak adalah Rp120.000. Harga $1$ tiket dewasa (dalam rupiah) adalah ...",
+      "jawaban": [
+        "40000"
+      ],
+      "pembahasan": "Model: $3d + 2a = 140.000$ dan $2d + 4a = 120.000$. Persamaan pertama dikali $2$: $6d + 4a = 280.000$. Dikurangi persamaan kedua: $4d = 160.000$ sehingga $d = 40.000$."
+    },
+    {
+      "id": "ua8-29b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Harga tiket $3$ orang dewasa dan $2$ anak adalah Rp140.000. Harga tiket $2$ orang dewasa dan $4$ anak adalah Rp120.000. Harga $1$ tiket anak (dalam rupiah) adalah ...",
+      "jawaban": [
+        "10000"
+      ],
+      "pembahasan": "Dari soal sebelumnya $d = 40.000$. Maka $3(40.000) + 2a = 140.000$ sehingga $2a = 20.000$ dan $a = 10.000$."
+    },
+    {
+      "id": "ua8-29c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Harga satu tiket dewasa Rp40.000 dan satu tiket anak Rp10.000. Sebuah keluarga terdiri dari $2$ orang dewasa dan $3$ anak. Biaya yang harus dibayar (dalam rupiah) adalah ...",
+      "jawaban": [
+        "110000"
+      ],
+      "pembahasan": "$2(40.000) + 3(10.000) = 80.000 + 30.000 = 110.000$."
+    },
+    {
+      "id": "ua8-30a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $2x + y = 8$ dan $x - y = 1$ berpotongan di titik $P$. Hasil kali absis dan ordinat titik $P$ adalah ...",
+      "jawaban": [
+        "6"
+      ],
+      "pembahasan": "Dijumlahkan: $3x = 9$ sehingga $x = 3$, lalu $y = 2$. $P(3, 2)$ dan hasil kalinya $3 \\times 2 = 6$."
+    },
+    {
+      "id": "ua8-30b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis melalui titik $P(3, 2)$ dan sejajar dengan $y = -x + 4$. Garis itu memotong sumbu $x$ di titik $(a, 0)$. Nilai $a$ adalah ...",
+      "jawaban": [
+        "5"
+      ],
+      "pembahasan": "Gradien sejajar $m = -1$. $y - 2 = -(x - 3)$ sehingga $y = -x + 5$. Untuk $y = 0$: $x = 5$."
+    },
+    {
+      "id": "ua8-30c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Garis $y = -x + 5$ membentuk segitiga bersama kedua sumbu koordinat. Luas segitiga itu (dalam satuan luas) adalah ... (boleh ditulis desimal atau pecahan)",
+      "jawaban": [
+        "12,5",
+        "25/2"
+      ],
+      "pembahasan": "Memotong sumbu $x$ di $(5, 0)$ dan sumbu $y$ di $(0, 5)$. Luas $= \\frac{1}{2} \\times 5 \\times 5 = 12{,}5$."
+    }
+  ]
+}

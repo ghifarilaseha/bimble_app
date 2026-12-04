@@ -1,0 +1,553 @@
+{
+  "meta": {
+    "kelas": 7,
+    "semester": 1,
+    "bab": "uas-ganjil",
+    "judul": "Latihan UAS Semester Ganjil",
+    "versi": "2026-12-04",
+    "sumber": "Latihan AAS Ganjil 2026/2027, disesuaikan dengan kisi-kisi AAS Matematika Kelas VII (bilangan bulat, perpangkatan, pecahan, bentuk aljabar)"
+  },
+  "soal": [
+    {
+      "id": "ua7-01",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Pagi hari suhu di Dieng $-3^{\\circ}$C. Siang hari suhu naik $8^{\\circ}$C, lalu malam hari turun $10^{\\circ}$C dari suhu siang. Berapa suhu malam hari?",
+      "opsi": {
+        "a": "$-5^{\\circ}$C",
+        "b": "$5^{\\circ}$C",
+        "c": "$-1^{\\circ}$C",
+        "d": "$-15^{\\circ}$C"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$-3 + 8 = 5$, lalu $5 - 10 = -5$. Jadi suhu malam hari $-5^{\\circ}$C."
+    },
+    {
+      "id": "ua7-02",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $15 - (-7) + (-12)$ adalah ...",
+      "opsi": {
+        "a": "$34$",
+        "b": "$-4$",
+        "c": "$10$",
+        "d": "$20$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "$15 - (-7) = 15 + 7 = 22$, lalu $22 + (-12) = 10$."
+    },
+    {
+      "id": "ua7-03",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $-24 : (-6) + 5 \\times (-3)$ adalah ...",
+      "opsi": {
+        "a": "$19$",
+        "b": "$-11$",
+        "c": "$-27$",
+        "d": "$11$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "Bagi dan kali dikerjakan lebih dulu: $-24 : (-6) = 4$ dan $5 \\times (-3) = -15$. Jadi $4 + (-15) = -11$."
+    },
+    {
+      "id": "ua7-04",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah lomba terdiri dari $40$ soal. Jawaban benar mendapat skor $4$, salah $-2$, dan tidak dijawab $-1$. Sinta menjawab benar $30$ soal dan total skornya $105$. Berapa soal yang dijawab salah oleh Sinta?",
+      "opsi": {
+        "a": "$3$",
+        "b": "$5$",
+        "c": "$7$",
+        "d": "$10$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "Skor dari soal benar $30 \\times 4 = 120$, sehingga soal salah dan kosong memberi $105 - 120 = -15$. Banyaknya soal salah ($s$) dan kosong ($k$): $s + k = 10$ dan $2s + k = 15$. Selisihnya $s = 5$."
+    },
+    {
+      "id": "ua7-05",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil kali tiga bilangan bulat berurutan adalah $-24$. Berapa jumlah ketiga bilangan itu?",
+      "opsi": {
+        "a": "$9$",
+        "b": "$-3$",
+        "c": "$-6$",
+        "d": "$-9$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Hasil kali negatif dari tiga bilangan berurutan hanya mungkin bila ketiganya negatif: $(-4) \\times (-3) \\times (-2) = -24$. Jumlahnya $-9$."
+    },
+    {
+      "id": "ua7-06",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Jika $8 \\times 8 \\times 8 \\times 8$ ditulis sebagai perpangkatan dengan basis $2$, hasilnya ...",
+      "opsi": {
+        "a": "$2^{7}$",
+        "b": "$2^{8}$",
+        "c": "$2^{12}$",
+        "d": "$2^{32}$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "$8 = 2^3$, sehingga $8^4 = (2^3)^4 = 2^{12}$."
+    },
+    {
+      "id": "ua7-07",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk sederhana dari $(5^6 \\times 5^2) : 5^5$ adalah ...",
+      "opsi": {
+        "a": "$5^{3}$",
+        "b": "$5^{8}$",
+        "c": "$5^{13}$",
+        "d": "$5^{7}$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$5^{6+2-5} = 5^3$."
+    },
+    {
+      "id": "ua7-08",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Nilai dari $(-2)^4 - 2^4$ adalah ...",
+      "opsi": {
+        "a": "$-32$",
+        "b": "$-16$",
+        "c": "$32$",
+        "d": "$0$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "$(-2)^4 = 16$ (pangkat genap) dan $2^4 = 16$, sehingga hasilnya $0$."
+    },
+    {
+      "id": "ua7-09",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Nilai dari $3^{-2} + 3^{0}$ adalah ...",
+      "opsi": {
+        "a": "$-8$",
+        "b": "$1\\frac{1}{9}$",
+        "c": "$\\frac{1}{9}$",
+        "d": "$-5$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "$3^{-2} = \\frac{1}{9}$ dan $3^0 = 1$, sehingga hasilnya $1\\frac{1}{9}$."
+    },
+    {
+      "id": "ua7-10",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Satu bakteri membelah diri menjadi $2$ setiap $15$ menit. Mula-mula ada $3$ bakteri. Berapa banyak bakteri setelah $2$ jam?",
+      "opsi": {
+        "a": "$48$",
+        "b": "$384$",
+        "c": "$768$",
+        "d": "$1.536$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "$2$ jam $= 120$ menit $= 8$ kali pembelahan. Banyak bakteri $3 \\times 2^8 = 3 \\times 256 = 768$."
+    },
+    {
+      "id": "ua7-11",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Di antara bilangan berikut, mana yang nilainya paling besar?",
+      "opsi": {
+        "a": "$0{,}7$",
+        "b": "$72\\%$",
+        "c": "$\\frac{5}{8}$",
+        "d": "$\\frac{3}{4}$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Ubah ke desimal: $0{,}7$; $0{,}72$; $0{,}625$; $0{,}75$. Yang terbesar adalah $\\frac{3}{4}$."
+    },
+    {
+      "id": "ua7-12",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Nilai $\\frac{2}{5} + 0{,}15$ jika dinyatakan dalam persen adalah ...",
+      "opsi": {
+        "a": "$17\\%$",
+        "b": "$55\\%$",
+        "c": "$0{,}55\\%$",
+        "d": "$42\\%$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "$\\frac{2}{5} = 0{,}4$, sehingga $0{,}4 + 0{,}15 = 0{,}55 = 55\\%$."
+    },
+    {
+      "id": "ua7-13",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $2\\frac{1}{2} + 1\\frac{3}{4} - \\frac{3}{8}$ adalah ...",
+      "opsi": {
+        "a": "$3\\frac{7}{8}$",
+        "b": "$3\\frac{3}{8}$",
+        "c": "$4\\frac{1}{8}$",
+        "d": "$4\\frac{5}{8}$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "Samakan penyebut $8$: $\\frac{20}{8} + \\frac{14}{8} - \\frac{3}{8} = \\frac{31}{8} = 3\\frac{7}{8}$."
+    },
+    {
+      "id": "ua7-14",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $0{,}25 \\times 2\\frac{2}{5} : \\frac{3}{5}$ adalah ...",
+      "opsi": {
+        "a": "$1$",
+        "b": "$\\frac{1}{4}$",
+        "c": "$\\frac{4}{25}$",
+        "d": "$2$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$0{,}25 \\times \\frac{12}{5} = \\frac{1}{4} \\times \\frac{12}{5} = \\frac{3}{5}$, lalu $\\frac{3}{5} : \\frac{3}{5} = 1$."
+    },
+    {
+      "id": "ua7-15",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Ibu mempunyai $3$ kg gula. Sebanyak $1\\frac{1}{4}$ kg dipakai untuk membuat kue, lalu $40\\%$ dari sisanya dipakai untuk membuat minuman. Berapa kg gula yang masih tersisa?",
+      "opsi": {
+        "a": "$0{,}7$ kg",
+        "b": "$0{,}55$ kg",
+        "c": "$1{,}05$ kg",
+        "d": "$1{,}75$ kg"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "Sisa setelah kue $3 - 1{,}25 = 1{,}75$ kg. Minuman $40\\% \\times 1{,}75 = 0{,}7$ kg. Sisa akhir $1{,}75 - 0{,}7 = 1{,}05$ kg."
+    },
+    {
+      "id": "ua7-16",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah tangki berisi air $\\frac{2}{5}$ bagian. Setelah ditambah $30$ liter, isinya menjadi $\\frac{7}{10}$ bagian. Berapa liter kapasitas tangki itu?",
+      "opsi": {
+        "a": "$60$",
+        "b": "$75$",
+        "c": "$90$",
+        "d": "$100$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Tambahan $\\frac{7}{10} - \\frac{4}{10} = \\frac{3}{10}$ bagian $= 30$ liter, sehingga $\\frac{1}{10}$ bagian $= 10$ liter dan kapasitasnya $100$ liter."
+    },
+    {
+      "id": "ua7-17",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk $6p - 2q + 3 - p$ disederhanakan. Hasilnya memiliki banyak suku dan koefisien $p$ berturut-turut ...",
+      "opsi": {
+        "a": "$4$ suku, $6$",
+        "b": "$3$ suku, $5$",
+        "c": "$3$ suku, $6$",
+        "d": "$2$ suku, $5$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "$6p - p = 5p$, sehingga bentuknya $5p - 2q + 3$: $3$ suku dan koefisien $p$ adalah $5$."
+    },
+    {
+      "id": "ua7-18",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Pasangan suku yang sejenis adalah ...",
+      "opsi": {
+        "a": "$4ab$ dan $4a$",
+        "b": "$2xy^2$ dan $2x^2y$",
+        "c": "$3x^2y$ dan $-5yx^2$",
+        "d": "$7m$ dan $7m^2$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "Suku sejenis memiliki variabel dan pangkat yang sama. $yx^2$ sama dengan $x^2y$, jadi $3x^2y$ dan $-5yx^2$ sejenis. Pasangan lain pangkatnya berbeda."
+    },
+    {
+      "id": "ua7-19",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk sederhana dari $5x - 3y + 2 - 2x + 4y - 6$ adalah ...",
+      "opsi": {
+        "a": "$3x + y - 4$",
+        "b": "$3x - 7y - 4$",
+        "c": "$7x + y - 8$",
+        "d": "$3x + y + 8$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$(5x - 2x) + (-3y + 4y) + (2 - 6) = 3x + y - 4$."
+    },
+    {
+      "id": "ua7-20",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil pengurangan $(3a - 2b + 5)$ dari $(7a + b - 1)$ adalah ...",
+      "opsi": {
+        "a": "$-4a - 3b + 6$",
+        "b": "$4a + 3b - 6$",
+        "c": "$4a - b + 4$",
+        "d": "$10a - b + 4$"
+      },
+      "kunci": "b",
+      "acakOpsi": true,
+      "pembahasan": "$(7a + b - 1) - (3a - 2b + 5) = 7a - 3a + b + 2b - 1 - 5 = 4a + 3b - 6$."
+    },
+    {
+      "id": "ua7-21",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $(2x + 3)(x - 4)$ adalah ...",
+      "opsi": {
+        "a": "$2x^2 - 12$",
+        "b": "$2x^2 + 5x - 12$",
+        "c": "$2x^2 - 5x - 12$",
+        "d": "$2x^2 - 11x - 12$"
+      },
+      "kunci": "c",
+      "acakOpsi": true,
+      "pembahasan": "$2x^2 - 8x + 3x - 12 = 2x^2 - 5x - 12$."
+    },
+    {
+      "id": "ua7-22",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $(18a^3 - 12a^2 + 6a) : 6a$ adalah ...",
+      "opsi": {
+        "a": "$3a^2 - 2a + 1$",
+        "b": "$3a^2 - 2a$",
+        "c": "$3a^3 - 2a^2 + a$",
+        "d": "$12a^2 - 6a$"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "Setiap suku dibagi $6a$: $3a^2 - 2a + 1$. Suku terakhir $6a : 6a = 1$, bukan hilang."
+    },
+    {
+      "id": "ua7-23",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Harga $1$ kg apel adalah $x$ rupiah dan $1$ kg jeruk adalah $y$ rupiah. Ibu membeli $3$ kg apel dan $2$ kg jeruk. Ayah membeli $1$ kg apel dan $4$ kg jeruk. Jika $x = $ Rp30.000 dan $y = $ Rp20.000, berapa total belanja mereka berdua?",
+      "opsi": {
+        "a": "Rp200.000",
+        "b": "Rp220.000",
+        "c": "Rp260.000",
+        "d": "Rp240.000"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Total $= (3x + 2y) + (x + 4y) = 4x + 6y = 4(30.000) + 6(20.000) = 120.000 + 120.000 = 240.000$."
+    },
+    {
+      "id": "ua7-24",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Jika $x = -2$, nilai dari $3x^2 - 2x(x - 1)$ adalah ...",
+      "opsi": {
+        "a": "$-8$",
+        "b": "$16$",
+        "c": "$8$",
+        "d": "$0$"
+      },
+      "kunci": "d",
+      "acakOpsi": true,
+      "pembahasan": "Sederhanakan dulu: $3x^2 - 2x^2 + 2x = x^2 + 2x$. Untuk $x = -2$: $4 - 4 = 0$."
+    },
+    {
+      "id": "ua7-25",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah persegi panjang luasnya $(x^2 + 7x + 12)$ cm$^2$ dan panjangnya $(x + 4)$ cm. Jika $x = 5$, berapa keliling persegi panjang itu?",
+      "opsi": {
+        "a": "$34$ cm",
+        "b": "$17$ cm",
+        "c": "$36$ cm",
+        "d": "$72$ cm"
+      },
+      "kunci": "a",
+      "acakOpsi": true,
+      "pembahasan": "$x^2 + 7x + 12 = (x + 3)(x + 4)$, sehingga lebarnya $(x + 3)$ cm. Untuk $x = 5$: panjang $9$ cm, lebar $8$ cm, keliling $2(9 + 8) = 34$ cm."
+    },
+    {
+      "id": "ua7-26a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah kapal selam berada $120$ m di bawah permukaan laut. Kapal itu naik $45$ m, lalu menyelam lagi sejauh dua kali jarak naiknya tadi. Posisi kapal selam sekarang terhadap permukaan laut (tulis dengan tanda negatif bila di bawah permukaan, dalam meter) adalah ...",
+      "jawaban": [
+        "-165"
+      ],
+      "pembahasan": "Posisi $= -120 + 45 - 2 \\times 45 = -120 + 45 - 90 = -165$ m, yaitu $165$ m di bawah permukaan laut."
+    },
+    {
+      "id": "ua7-26b",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah helikopter terbang tepat di atas kapal selam pada soal sebelumnya (kapal berada di $-165$ m), pada ketinggian $35$ m di atas permukaan laut. Jarak helikopter ke kapal selam (dalam meter) adalah ...",
+      "jawaban": [
+        "200"
+      ],
+      "pembahasan": "Jarak $= 35 - (-165) = 35 + 165 = 200$ m."
+    },
+    {
+      "id": "ua7-27",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Dito menghitung $(2^3)^2 \\times 2^4$ dan mendapat $2^9$ karena menjumlahkan semua pangkat ($3 + 2 + 4$). Jawaban Dito keliru. Nilai yang benar dari $(2^3)^2 \\times 2^4$ adalah ...",
+      "jawaban": [
+        "1024",
+        "2^10"
+      ],
+      "pembahasan": "Pangkat dari pangkat dikalikan: $(2^3)^2 = 2^6$. Lalu $2^6 \\times 2^4 = 2^{10} = 1.024$. Dito salah karena menjumlahkan pangkat $3$ dan $2$, padahal seharusnya dikalikan."
+    },
+    {
+      "id": "ua7-28a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Uang saku Nadia dalam seminggu Rp60.000. Sebanyak $\\frac{1}{3}$ dipakai untuk makan dan $\\frac{1}{4}$ untuk transportasi. Dari sisanya, $40\\%$ ditabung dan sisanya lagi untuk jajan. Uang yang ditabung Nadia (dalam rupiah) adalah ...",
+      "jawaban": [
+        "10000"
+      ],
+      "pembahasan": "Makan $\\frac{1}{3} \\times 60.000 = 20.000$ dan transportasi $\\frac{1}{4} \\times 60.000 = 15.000$. Sisa $60.000 - 35.000 = 25.000$. Ditabung $40\\% \\times 25.000 = 10.000$."
+    },
+    {
+      "id": "ua7-28b",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Pada soal Nadia sebelumnya (uang saku Rp60.000, makan $\\frac{1}{3}$, transportasi $\\frac{1}{4}$, lalu $40\\%$ dari sisanya ditabung), uang yang dipakai untuk jajan (dalam rupiah) adalah ...",
+      "jawaban": [
+        "15000"
+      ],
+      "pembahasan": "Sisa $25.000$, ditabung $10.000$, sehingga jajan $25.000 - 10.000 = 15.000$ (atau $60\\% \\times 25.000$)."
+    },
+    {
+      "id": "ua7-29a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah persegi panjang memiliki panjang $(2x + 5)$ cm dan lebar $(x - 1)$ cm. Kelilingnya dalam bentuk aljabar paling sederhana adalah ... cm. (Tulis tanpa spasi, pangkat dengan tanda ^.)",
+      "jawaban": [
+        "6x+8",
+        "8+6x"
+      ],
+      "pembahasan": "$K = 2(p + l) = 2(2x + 5 + x - 1) = 2(3x + 4) = 6x + 8$."
+    },
+    {
+      "id": "ua7-29b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Persegi panjang yang sama (panjang $(2x + 5)$ cm, lebar $(x - 1)$ cm) memiliki luas dalam bentuk aljabar paling sederhana ... cm$^2$. (Tulis tanpa spasi, pangkat dengan tanda ^, contoh $3x^2+5$ ditulis 3x^2+5.)",
+      "jawaban": [
+        "2x^2+3x-5",
+        "2x²+3x-5",
+        "3x+2x^2-5",
+        "-5+3x+2x^2",
+        "3x+2x²-5",
+        "-5+3x+2x²"
+      ],
+      "pembahasan": "$L = (2x + 5)(x - 1) = 2x^2 - 2x + 5x - 5 = 2x^2 + 3x - 5$."
+    },
+    {
+      "id": "ua7-29c",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Persegi panjang dengan panjang $(2x + 5)$ cm dan lebar $(x - 1)$ cm. Jika $x = 6$, kelilingnya (dalam cm) adalah ...",
+      "jawaban": [
+        "44"
+      ],
+      "pembahasan": "Panjang $17$ cm dan lebar $5$ cm. Keliling $2(17 + 5) = 44$ cm (cocok dengan $6x + 8 = 44$)."
+    },
+    {
+      "id": "ua7-29d",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Persegi panjang dengan panjang $(2x + 5)$ cm dan lebar $(x - 1)$ cm. Jika $x = 6$, luasnya (dalam cm$^2$) adalah ...",
+      "jawaban": [
+        "85"
+      ],
+      "pembahasan": "Panjang $17$ cm dan lebar $5$ cm. Luas $17 \\times 5 = 85$ cm$^2$ (cocok dengan $2x^2 + 3x - 5 = 72 + 18 - 5 = 85$)."
+    },
+    {
+      "id": "ua7-30a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah kebun berbentuk persegi panjang dengan luas $(2x^2 + 10x)$ m$^2$ dan lebar $2x$ m. Panjang kebun dalam bentuk aljabar adalah ... m. (Tulis tanpa spasi.)",
+      "jawaban": [
+        "x+5",
+        "5+x"
+      ],
+      "pembahasan": "Panjang $= \\text{luas} : \\text{lebar} = (2x^2 + 10x) : 2x = x + 5$."
+    },
+    {
+      "id": "ua7-30b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Kebun pada soal sebelumnya (luas $(2x^2 + 10x)$ m$^2$, lebar $2x$ m, panjang $(x + 5)$ m) memiliki keliling dalam bentuk aljabar ... m. (Tulis tanpa spasi.)",
+      "jawaban": [
+        "6x+10",
+        "10+6x"
+      ],
+      "pembahasan": "$K = 2(p + l) = 2(x + 5 + 2x) = 2(3x + 5) = 6x + 10$."
+    },
+    {
+      "id": "ua7-30c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Kebun pada soal sebelumnya (luas $(2x^2 + 10x)$ m$^2$, lebar $2x$ m, panjang $(x + 5)$ m). Jika lebar kebun $8$ m, luas kebun (dalam m$^2$) adalah ...",
+      "jawaban": [
+        "72"
+      ],
+      "pembahasan": "$2x = 8$ sehingga $x = 4$. Panjang $4 + 5 = 9$ m, luas $9 \\times 8 = 72$ m$^2$."
+    }
+  ]
+}

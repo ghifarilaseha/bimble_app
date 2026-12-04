@@ -1,0 +1,629 @@
+{
+  "meta": {
+    "kelas": 9,
+    "semester": 1,
+    "bab": "uas-ganjil",
+    "judul": "Latihan UAS Semester Ganjil",
+    "versi": "2026-12-04",
+    "sumber": "Latihan AAS Ganjil 2026/2027, seluruh lima bab Modul MGMP Kelas IX SMPN 14 Bandung"
+  },
+  "terkunci": true,
+  "digembok": "2026-12-04",
+  "soal": [
+    {
+      "id": "ua9-01",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Nilai dari $3^{-2} \\times 3^{5}$ adalah ...",
+      "opsi": {
+        "a": "$3^{-10}$",
+        "b": "$\\frac{1}{27}$",
+        "c": "$27$",
+        "d": "$81$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDNeey0yKzV9ID0gM14zID0gMjckLg==",
+      "kunci": "9019a148c4af83d875138dfcf2978f848d4b5627fd9260596cd279da7d7e2cef"
+    },
+    {
+      "id": "ua9-02",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk baku dari $0{,}000045$ adalah ...",
+      "opsi": {
+        "a": "$4{,}5 \\times 10^{-5}$",
+        "b": "$4{,}5 \\times 10^{-4}$",
+        "c": "$45 \\times 10^{-6}$",
+        "d": "$4{,}5 \\times 10^{5}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "S29tYSBkaWdlc2VyICQ1JCB0ZW1wYXQga2Uga2FuYW4gc2VoaW5nZ2EgJDR7LH01IFx0aW1lcyAxMF57LTV9JC4gQmVudHVrIGJha3UgbWVuc3lhcmF0a2FuIGFuZ2thIGRlcGFuIGFudGFyYSAkMSQgZGFuICQxMCQu",
+      "kunci": "f642db5b23cef480c9426203413dcb925332603142c1c0378f8cc427060031b3"
+    },
+    {
+      "id": "ua9-03",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $\\sqrt{72} + \\sqrt{50} - \\sqrt{18}$ adalah ...",
+      "opsi": {
+        "a": "$8\\sqrt{2}$",
+        "b": "$4\\sqrt{2}$",
+        "c": "$\\sqrt{104}$",
+        "d": "$14\\sqrt{2}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDZcc3FydHsyfSArIDVcc3FydHsyfSAtIDNcc3FydHsyfSA9IDhcc3FydHsyfSQu",
+      "kunci": "691bb52692705a615c464e5ca0cba76ecad480eab888b57982c871f2a2c9aa84"
+    },
+    {
+      "id": "ua9-04",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk rasional dari $\\dfrac{6}{\\sqrt{5} - \\sqrt{2}}$ adalah ...",
+      "opsi": {
+        "a": "$2\\sqrt{5} - 2\\sqrt{2}$",
+        "b": "$2\\sqrt{5} + 2\\sqrt{2}$",
+        "c": "$6\\sqrt{5} + 6\\sqrt{2}$",
+        "d": "$\\sqrt{5} + \\sqrt{2}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "S2FsaWthbiBzZWthd2FuICQoXHNxcnR7NX0gKyBcc3FydHsyfSkkOiAkXGZyYWN7Nihcc3FydHs1fSArIFxzcXJ0ezJ9KX17NSAtIDJ9ID0gMlxzcXJ0ezV9ICsgMlxzcXJ0ezJ9JC4=",
+      "kunci": "4c4150048c62088252bbae512c6396358f35e9ab70ff97dc2c9d06923d092dad"
+    },
+    {
+      "id": "ua9-05",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $(\\sqrt{3} + \\sqrt{2})^2 - (\\sqrt{3} - \\sqrt{2})^2$ adalah ...",
+      "opsi": {
+        "a": "$2\\sqrt{6}$",
+        "b": "$10$",
+        "c": "$4\\sqrt{6}$",
+        "d": "$0$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JCg1ICsgMlxzcXJ0ezZ9KSAtICg1IC0gMlxzcXJ0ezZ9KSA9IDRcc3FydHs2fSQu",
+      "kunci": "903f0d3d262a66532adc0488b97eaa4a8e6b043cf57071b7aed48751ead113be"
+    },
+    {
+      "id": "ua9-06",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik $A(3, -5)$ dicerminkan terhadap sumbu $x$. Bayangannya adalah ...",
+      "opsi": {
+        "a": "$(-3, -5)$",
+        "b": "$(3, 5)$",
+        "c": "$(-3, 5)$",
+        "d": "$(5, 3)$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "UGVuY2VybWluYW4gdGVyaGFkYXAgc3VtYnUgJHgkOiAkKHgsIHkpIFx0byAoeCwgLXkpJCwgc2VoaW5nZ2EgJCgzLCA1KSQu",
+      "kunci": "23834f5b628972d6adbd8f2badfddb475f9a8ccfe98d88c6e8b85eb6f2a8f55e"
+    },
+    {
+      "id": "ua9-07",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik $P(-2, 4)$ ditranslasikan oleh $\\begin{pmatrix} 5 \\\\ -3 \\end{pmatrix}$, lalu hasilnya dicerminkan terhadap sumbu $y$. Bayangan akhirnya adalah ...",
+      "opsi": {
+        "a": "$(3, 1)$",
+        "b": "$(-7, 7)$",
+        "c": "$(3, -1)$",
+        "d": "$(-3, 1)$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "VHJhbnNsYXNpOiAkKC0yICsgNSwgNCAtIDMpID0gKDMsIDEpJC4gQ2VybWluIHRlcmhhZGFwIHN1bWJ1ICR5JDogJCh4LCB5KSBcdG8gKC14LCB5KSQsIHNlaGluZ2dhICQoLTMsIDEpJC4=",
+      "kunci": "e863b42e5dc07b4d9a26a9ddfaf3c0c2d11036a152668c5d9b7294058bc35089"
+    },
+    {
+      "id": "ua9-08",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik $B(4, 1)$ dirotasi $90^{\\circ}$ berlawanan arah jarum jam dengan pusat $O(0, 0)$. Bayangannya adalah ...",
+      "opsi": {
+        "a": "$(1, -4)$",
+        "b": "$(-4, -1)$",
+        "c": "$(-1, 4)$",
+        "d": "$(1, 4)$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "Um90YXNpICQ5MF57XGNpcmN9JCBiZXJsYXdhbmFuIGphcnVtIGphbTogJCh4LCB5KSBcdG8gKC15LCB4KSQsIHNlaGluZ2dhICQoLTEsIDQpJC4=",
+      "kunci": "c7b8a6951467afe18980d4980e4a895c8c44e8348b379d4b595e90ba59d84bb0"
+    },
+    {
+      "id": "ua9-09",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Titik $C(3, -1)$ didilatasi dengan pusat $O$ dan faktor skala $-2$. Bayangannya adalah ...",
+      "opsi": {
+        "a": "$(6, -2)$",
+        "b": "$(-6, 2)$",
+        "c": "$(1, -3)$",
+        "d": "$(-6, -2)$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JChreCwga3kpID0gKC0yIFx0aW1lcyAzLCAtMiBcdGltZXMgKC0xKSkgPSAoLTYsIDIpJC4=",
+      "kunci": "05c1f76817e6913482ad9c57f855b3904842a1850540f9e462a3dc03da9343a6"
+    },
+    {
+      "id": "ua9-10",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Segitiga dengan titik $A(1, 1)$, $B(4, 1)$, dan $C(1, 3)$ didilatasi dengan pusat $O$ dan faktor skala $3$. Berapa luas segitiga bayangannya?",
+      "opsi": {
+        "a": "$9$ satuan luas",
+        "b": "$18$ satuan luas",
+        "c": "$27$ satuan luas",
+        "d": "$81$ satuan luas"
+      },
+      "acakOpsi": true,
+      "pembahasan": "THVhcyBhd2FsICRcZnJhY3sxfXsyfSBcdGltZXMgMyBcdGltZXMgMiA9IDMkLiBMdWFzIGJheWFuZ2FuICQ9IGteMiBcdGltZXMkIGx1YXMgYXdhbCAkPSA5IFx0aW1lcyAzID0gMjckLg==",
+      "kunci": "2db5d8851aa00da9b669ff1c5c2408614616dea24637ca4e04e1835fdf828950"
+    },
+    {
+      "id": "ua9-11",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah dadu dilempar sekali. Berapa peluang muncul mata dadu bilangan prima?",
+      "opsi": {
+        "a": "$\\frac{1}{2}$",
+        "b": "$\\frac{1}{3}$",
+        "c": "$\\frac{2}{3}$",
+        "d": "$\\frac{1}{6}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "QmlsYW5nYW4gcHJpbWEgcGFkYSBkYWR1OiAkMiwgMywgNSQgKGFkYSAkMyQgZGFyaSAkNiQpLiBQZWx1YW5nbnlhICRcZnJhY3szfXs2fSA9IFxmcmFjezF9ezJ9JC4=",
+      "kunci": "d03ab51c2b8ed48e33b8ba10ce813c2b21cdae93c79fbd0ccd79a7c0cd843d9e"
+    },
+    {
+      "id": "ua9-12",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah kantong berisi $3$ bola kuning, $5$ bola hijau, dan $7$ bola biru. Satu bola diambil secara acak. Berapa peluang yang terambil bukan bola hijau?",
+      "opsi": {
+        "a": "$\\frac{1}{3}$",
+        "b": "$\\frac{1}{5}$",
+        "c": "$\\frac{7}{15}$",
+        "d": "$\\frac{2}{3}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "QnVrYW4gaGlqYXU6ICQzICsgNyA9IDEwJCBkYXJpICQxNSQgYm9sYSwgc2VoaW5nZ2EgJFxmcmFjezEwfXsxNX0gPSBcZnJhY3syfXszfSQu",
+      "kunci": "d35e0319386cbcbf16580d5c823f6c4ec0bce8bb4b1f4d7c9d4f0015c670ef4b"
+    },
+    {
+      "id": "ua9-13",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Dua dadu dilempar bersamaan. Berapa peluang jumlah mata dadunya $8$?",
+      "opsi": {
+        "a": "$\\frac{1}{6}$",
+        "b": "$\\frac{5}{36}$",
+        "c": "$\\frac{1}{9}$",
+        "d": "$\\frac{7}{36}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "UGFzYW5nYW4gYmVyanVtbGFoICQ4JDogJCgyLDYpLCAoMyw1KSwgKDQsNCksICg1LDMpLCAoNiwyKSQgeWFpdHUgJDUkIGRhcmkgJDM2JC4=",
+      "kunci": "e610745bcdb8b5d66f62564c731cd73f23ba2801cf4d2ebf8dd67077ba9c566a"
+    },
+    {
+      "id": "ua9-14",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah dadu dilempar $60$ kali dan mata $6$ muncul $15$ kali. Berdasarkan frekuensi relatif tersebut, berapa perkiraan banyak muncul mata $6$ jika dadu itu dilempar $200$ kali?",
+      "opsi": {
+        "a": "$33$",
+        "b": "$40$",
+        "c": "$60$",
+        "d": "$50$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "RnJla3VlbnNpIHJlbGF0aWYgJFxmcmFjezE1fXs2MH0gPSBcZnJhY3sxfXs0fSQuIFBlcmtpcmFhbiAkXGZyYWN7MX17NH0gXHRpbWVzIDIwMCA9IDUwJC4=",
+      "kunci": "3cd52b6951033c73ef04517a4911f567ae0233002fbc0ac0a277b06be834570c"
+    },
+    {
+      "id": "ua9-15",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah kantong berisi $4$ bola merah dan sejumlah bola biru. Peluang terambil bola merah adalah $\\frac{1}{3}$. Kemudian $2$ bola biru dikeluarkan dari kantong. Berapa peluang terambil bola merah sekarang?",
+      "opsi": {
+        "a": "$\\frac{1}{3}$",
+        "b": "$\\frac{2}{5}$",
+        "c": "$\\frac{1}{2}$",
+        "d": "$\\frac{4}{15}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFxmcmFjezR9ezQgKyBifSA9IFxmcmFjezF9ezN9JCBzZWhpbmdnYSAkYiA9IDgkIGRhbiB0b3RhbCAkMTIkIGJvbGEuIFNldGVsYWggJDIkIGJvbGEgYmlydSBrZWx1YXIsIHRvdGFsICQxMCQgYm9sYS4gUGVsdWFuZyAkXGZyYWN7NH17MTB9ID0gXGZyYWN7Mn17NX0kLg==",
+      "kunci": "20fa425f5854beea23943273e1f0e7f7d86f6122b6f0a4bf97985f7e2cd53a1d"
+    },
+    {
+      "id": "ua9-16",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Pasangan bangun yang pasti sebangun adalah ...",
+      "opsi": {
+        "a": "dua persegi panjang",
+        "b": "dua belah ketupat",
+        "c": "dua persegi",
+        "d": "dua segitiga sama kaki"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2VtdWEgc3VkdXQgcGVyc2VnaSAkOTBee1xjaXJjfSQgZGFuIHBlcmJhbmRpbmdhbiBzaXNpbnlhIHNlbGFsdSBzYW1hLCBzZWhpbmdnYSBkdWEgcGVyc2VnaSBwYXN0aSBzZWJhbmd1bi4gUGVyc2VnaSBwYW5qYW5nLCBiZWxhaCBrZXR1cGF0LCBkYW4gc2VnaXRpZ2Egc2FtYSBrYWtpIGJlbHVtIHRlbnR1Lg==",
+      "kunci": "85e63ff12db886b09ff6abb06dacb4bc31eff19316ccbadd7f272a73666b5083"
+    },
+    {
+      "id": "ua9-17",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah foto berukuran lebar $20$ cm dan tinggi $30$ cm ditempel pada karton yang lebarnya $30$ cm. Jarak foto ke tepi kiri, tepi kanan, dan tepi atas karton masing-masing $5$ cm. Jika foto dan karton sebangun, berapa jarak foto ke tepi bawah karton?",
+      "opsi": {
+        "a": "$5$ cm",
+        "b": "$7{,}5$ cm",
+        "c": "$10$ cm",
+        "d": "$15$ cm"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFxmcmFjezIwfXszMH0gPSBcZnJhY3szMH17dH0kIHNlaGluZ2dhIHRpbmdnaSBrYXJ0b24gJHQgPSA0NSQgY20uIEphcmFrIGtlIHRlcGkgYmF3YWggJD0gNDUgLSA1IC0gMzAgPSAxMCQgY20u",
+      "kunci": "9c72f016c7473a34f24913b5ad0e300ff8f3fa916aacddcb18c9c8e8e8277ff2"
+    },
+    {
+      "id": "ua9-18",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Pada segitiga $ABC$, titik $D$ terletak pada $AB$ dan titik $E$ pada $AC$ sehingga $DE$ sejajar $BC$. Jika $AD = 4$ cm, $DB = 6$ cm, dan $DE = 6$ cm, berapa panjang $BC$?",
+      "opsi": {
+        "a": "$9$ cm",
+        "b": "$10$ cm",
+        "c": "$12$ cm",
+        "d": "$15$ cm"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFx0cmlhbmdsZSBBREUkIHNlYmFuZ3VuIGRlbmdhbiAkXHRyaWFuZ2xlIEFCQyQ6ICRcZnJhY3tBRH17QUJ9ID0gXGZyYWN7REV9e0JDfSQsIHlhaXR1ICRcZnJhY3s0fXsxMH0gPSBcZnJhY3s2fXtCQ30kIHNlaGluZ2dhICRCQyA9IDE1JCBjbS4=",
+      "kunci": "745634761c684144379d9dcaae2eb9527e89908e0c99c00c3d8025e53616fdff"
+    },
+    {
+      "id": "ua9-19",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Segitiga $ABC$ kongruen dengan segitiga $KLM$. Diketahui $\\angle A = 50^{\\circ}$, $\\angle B = 70^{\\circ}$, $\\angle A = \\angle L$, dan $\\angle B = \\angle M$. Besar $\\angle K$ adalah ...",
+      "opsi": {
+        "a": "$50^{\\circ}$",
+        "b": "$60^{\\circ}$",
+        "c": "$70^{\\circ}$",
+        "d": "$120^{\\circ}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFxhbmdsZSBDID0gMTgwXntcY2lyY30gLSA1MF57XGNpcmN9IC0gNzBee1xjaXJjfSA9IDYwXntcY2lyY30kLiBLYXJlbmEgJFxhbmdsZSBBID0gXGFuZ2xlIEwkIGRhbiAkXGFuZ2xlIEIgPSBcYW5nbGUgTSQsIG1ha2EgJFxhbmdsZSBDJCBiZXJzZXN1YWlhbiBkZW5nYW4gJFxhbmdsZSBLJCwgamFkaSAkXGFuZ2xlIEsgPSA2MF57XGNpcmN9JC4=",
+      "kunci": "a07df0d989929b5e751dfbaec495a6a80a9770dfd33c4bae5f740bbfcc5dcfd5"
+    },
+    {
+      "id": "ua9-20",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Segitiga $ABC$ siku-siku di $A$. Titik $D$ terletak pada $BC$ sehingga $AD$ tegak lurus $BC$. Jika $BD = 4$ cm dan $DC = 9$ cm, berapa panjang $AD$?",
+      "opsi": {
+        "a": "$6$ cm",
+        "b": "$5$ cm",
+        "c": "$36$ cm",
+        "d": "$13$ cm"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFx0cmlhbmdsZSBBQkQkIHNlYmFuZ3VuIGRlbmdhbiAkXHRyaWFuZ2xlIENBRCQgc2VoaW5nZ2EgJFxmcmFje0FEfXtCRH0gPSBcZnJhY3tEQ317QUR9JC4gTWFrYSAkQUReMiA9IEJEIFx0aW1lcyBEQyA9IDM2JCBkYW4gJEFEID0gNiQgY20u",
+      "kunci": "b949c1cfbdf79b667c6e3ded13fb7c94f86af549f294a74df0f06b6e97062c02"
+    },
+    {
+      "id": "ua9-21",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah tabung berjari-jari $7$ cm dan tinggi $10$ cm (gunakan $\\pi = \\frac{22}{7}$). Berapa volumenya?",
+      "opsi": {
+        "a": "$1.540$ cm$^3$",
+        "b": "$440$ cm$^3$",
+        "c": "$2.200$ cm$^3$",
+        "d": "$3.080$ cm$^3$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFYgPSBccGkgcl4yIHQgPSBcZnJhY3syMn17N30gXHRpbWVzIDQ5IFx0aW1lcyAxMCA9IDEuNTQwJCBjbSReMyQu",
+      "kunci": "fa8445a98ebcbe195f00a24f3e241bad467803b5a6ac54ff52374d8a27c46494"
+    },
+    {
+      "id": "ua9-22",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah tabung tanpa tutup berjari-jari $7$ cm dan tinggi $10$ cm (gunakan $\\pi = \\frac{22}{7}$). Berapa luas permukaannya?",
+      "opsi": {
+        "a": "$748$ cm$^2$",
+        "b": "$440$ cm$^2$",
+        "c": "$528$ cm$^2$",
+        "d": "$594$ cm$^2$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "THVhcyBhbGFzICRcZnJhY3syMn17N30gXHRpbWVzIDQ5ID0gMTU0JCBkYW4gbHVhcyBzZWxpbXV0ICQyIFx0aW1lcyBcZnJhY3syMn17N30gXHRpbWVzIDcgXHRpbWVzIDEwID0gNDQwJC4gVGFucGEgdHV0dXA6ICQxNTQgKyA0NDAgPSA1OTQkIGNtJF4yJC4=",
+      "kunci": "50949b17b2e92caab6abfecabf4699f699bfcc0a95923714f869b881308d26ee"
+    },
+    {
+      "id": "ua9-23",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah kerucut berjari-jari $6$ cm dan tinggi $8$ cm. Berapa luas selimutnya?",
+      "opsi": {
+        "a": "$48\\pi$ cm$^2$",
+        "b": "$96\\pi$ cm$^2$",
+        "c": "$60\\pi$ cm$^2$",
+        "d": "$100\\pi$ cm$^2$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "R2FyaXMgcGVsdWtpcyAkcyA9IFxzcXJ0ezZeMiArIDheMn0gPSAxMCQgY20uIEx1YXMgc2VsaW11dCAkPSBccGkgciBzID0gXHBpIFx0aW1lcyA2IFx0aW1lcyAxMCA9IDYwXHBpJCBjbSReMiQu",
+      "kunci": "acc57cc91d5f7dd714ffdb12c33ad0adc866fd4f48ce2e4689c9a4155f717566"
+    },
+    {
+      "id": "ua9-24",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Volume bola berjari-jari $3$ cm adalah ...",
+      "opsi": {
+        "a": "$12\\pi$ cm$^3$",
+        "b": "$27\\pi$ cm$^3$",
+        "c": "$108\\pi$ cm$^3$",
+        "d": "$36\\pi$ cm$^3$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFYgPSBcZnJhY3s0fXszfVxwaSByXjMgPSBcZnJhY3s0fXszfVxwaSBcdGltZXMgMjcgPSAzNlxwaSQgY20kXjMkLg==",
+      "kunci": "71a91a0a30e5968d7a1421975c71c3ad84cc2f517105f885b763f7094134f0d0"
+    },
+    {
+      "id": "ua9-25",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah bola berjari-jari $6$ cm dimasukkan ke dalam tabung sehingga bola menyinggung alas, tutup, dan selimut tabung. Berapa volume ruang di dalam tabung yang tidak terisi bola?",
+      "opsi": {
+        "a": "$144\\pi$ cm$^3$",
+        "b": "$288\\pi$ cm$^3$",
+        "c": "$72\\pi$ cm$^3$",
+        "d": "$432\\pi$ cm$^3$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "VGFidW5nIGJlcmphcmktamFyaSAkNiQgY20gZGFuIHRpbmdnaSAkMTIkIGNtOiAkViA9IFxwaSBcdGltZXMgMzYgXHRpbWVzIDEyID0gNDMyXHBpJC4gQm9sYTogJFxmcmFjezR9ezN9XHBpIFx0aW1lcyAyMTYgPSAyODhccGkkLiBTaXNhbnlhICQ0MzJccGkgLSAyODhccGkgPSAxNDRccGkkIGNtJF4zJC4=",
+      "kunci": "6f0cb1bad46dbe11bee23d5195f0b61a90ced8f0f4659056ecac6459f16dd498"
+    },
+    {
+      "id": "ua9-26a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Kecepatan cahaya $3 \\times 10^5$ km/detik dan jarak Bumi ke Matahari $1{,}5 \\times 10^8$ km. Waktu yang diperlukan cahaya Matahari untuk sampai ke Bumi (dalam detik) adalah ...",
+      "pembahasan": "JHQgPSBcZnJhY3sxeyx9NSBcdGltZXMgMTBeOH17MyBcdGltZXMgMTBeNX0gPSAweyx9NSBcdGltZXMgMTBeMyA9IDUwMCQgZGV0aWsgKHNhbWEgZGVuZ2FuICQ4JCBtZW5pdCAkMjAkIGRldGlrKS4=",
+      "kunci": [
+        "6bb52fa5d56703ceb39576386ba9b9b198f85c5b9bedb7e100a7c407f7a6190d"
+      ]
+    },
+    {
+      "id": "ua9-26b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Cahaya merambat dengan kecepatan $2{,}5 \\times 10^5$ km/detik di suatu medium. Waktu yang diperlukan untuk menempuh jarak $1{,}5 \\times 10^8$ km (dalam detik) adalah ...",
+      "pembahasan": "JHQgPSBcZnJhY3sxeyx9NSBcdGltZXMgMTBeOH17MnssfTUgXHRpbWVzIDEwXjV9ID0gMHssfTYgXHRpbWVzIDEwXjMgPSA2MDAkIGRldGlrLg==",
+      "kunci": [
+        "adcc260adf1d4dba1e90c5478efe9de8683d7369c701f99a00688320ea5cc535"
+      ]
+    },
+    {
+      "id": "ua9-27a",
+      "level": 2,
+      "tipe": "koordinat",
+      "varian": "beberapa-titik",
+      "aktif": true,
+      "pertanyaan": "Segitiga $ABC$ dengan $A(1, 2)$, $B(4, 2)$, dan $C(1, 5)$ dicerminkan terhadap sumbu-$Y$. Taruh ketiga titik bayangannya, yaitu $A'$, $B'$, dan $C'$.",
+      "grid": {
+        "xMin": -6,
+        "xMax": 6,
+        "yMin": -1,
+        "yMax": 6
+      },
+      "bantu": {
+        "acuan": [
+          {
+            "titik": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "label": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ],
+        "cermin": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "pembahasan": "UGVuY2VybWluYW4gdGVyaGFkYXAgc3VtYnUtJFkkOiAkKHgsIHkpIFx0byAoLXgsIHkpJC4gTWFrYSAkQScoLTEsIDIpJCwgJEInKC00LCAyKSQsICRDJygtMSwgNSkkLg==",
+      "kunciTampil": "W1stMSwyXSxbLTQsMl0sWy0xLDVdXQ==",
+      "jumlahKunci": 3,
+      "kunci": [
+        "73581b8f5740fa640760799e9cce79ed49badf89f4be967c55ec9f7205c7f0d6",
+        "fa8cb45514b54fd966b0bbd49d8a79c6e7c581d169b10f62b0fbe00271cd085e",
+        "c6a8a815172ebf8d8bb67ea5f654e87d51636c72916ad065cfb302cd586261a2"
+      ]
+    },
+    {
+      "id": "ua9-27b",
+      "level": 3,
+      "tipe": "koordinat",
+      "varian": "beberapa-titik",
+      "aktif": true,
+      "pertanyaan": "Segitiga $A'B'C'$ dengan $A'(-1, 2)$, $B'(-4, 2)$, dan $C'(-1, 5)$ ditranslasikan oleh $\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}$. Taruh ketiga titik bayangan akhirnya, yaitu $A''$, $B''$, dan $C''$.",
+      "grid": {
+        "xMin": -6,
+        "xMax": 6,
+        "yMin": -3,
+        "yMax": 6
+      },
+      "bantu": {
+        "acuan": [
+          {
+            "titik": [
+              [
+                -1,
+                2
+              ],
+              [
+                -4,
+                2
+              ],
+              [
+                -1,
+                5
+              ]
+            ],
+            "label": [
+              "A'",
+              "B'",
+              "C'"
+            ]
+          }
+        ]
+      },
+      "pembahasan": "VHJhbnNsYXNpICRcYmVnaW57cG1hdHJpeH0gMyBcXCAtMiBcZW5ke3BtYXRyaXh9JCBtZW5hbWJhaCAkMyQgcGFkYSBhYnNpcyBkYW4gbWVuZ3VyYW5naSAkMiQgcGFkYSBvcmRpbmF0OiAkQScnKDIsIDApJCwgJEInJygtMSwgMCkkLCAkQycnKDIsIDMpJC4gQmFuZ3VuIGhhc2lsbnlhIGtvbmdydWVuIGRlbmdhbiBzZWdpdGlnYSAkQUJDJCBzZW11bGEga2FyZW5hIHJlZmxla3NpIGRhbiB0cmFuc2xhc2kgdGlkYWsgbWVuZ3ViYWggYmVudHVrIGRhbiB1a3VyYW4u",
+      "kunciTampil": "W1syLDBdLFstMSwwXSxbMiwzXV0=",
+      "jumlahKunci": 3,
+      "kunci": [
+        "db0206316e9577caf870dbf94fb6668d3ded10219cf185b2dfc513b497864384",
+        "638a35fe67aaad5ce408092818cf1ec2fef2759a284027441a1ee50c42d553d0",
+        "62c279a97cc641bcef4f68c96d04afc62e0b0c4c0b77c3c4fe7756e68a162a7e"
+      ]
+    },
+    {
+      "id": "ua9-28a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Dua dadu dilempar bersamaan. Banyak titik sampelnya adalah ...",
+      "pembahasan": "JDYgXHRpbWVzIDYgPSAzNiQu",
+      "kunci": [
+        "1ea2293d3035c1cbe7a343b793f7cdfdd7653740c1d8e3a3d460362cd400a4a4"
+      ]
+    },
+    {
+      "id": "ua9-28b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Dua dadu dilempar bersamaan. Peluang jumlah mata dadu paling banyak $4$ adalah ... (tulis sebagai pecahan paling sederhana, contoh 1/4)",
+      "pembahasan": "SnVtbGFoICRcbGUgNCQ6ICQoMSwxKSwgKDEsMiksICgyLDEpLCAoMSwzKSwgKDIsMiksICgzLDEpJCwgeWFpdHUgJDYkIGtlamFkaWFuLiBQZWx1YW5nICRcZnJhY3s2fXszNn0gPSBcZnJhY3sxfXs2fSQu",
+      "kunci": [
+        "536613a2452216603b14979b906add2165bd757d38d2ea96918bc1c74cd42b5e"
+      ]
+    },
+    {
+      "id": "ua9-28c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Dua dadu dilempar bersamaan sebanyak $180$ kali. Frekuensi harapan munculnya jumlah mata dadu paling banyak $4$ adalah ...",
+      "pembahasan": "RnJla3VlbnNpIGhhcmFwYW4gJD0gXGZyYWN7MX17Nn0gXHRpbWVzIDE4MCA9IDMwJCBrYWxpLg==",
+      "kunci": [
+        "6392ac6c21df0bbd7e0c94294d937b642252178616e45db513e2b659cc57685c"
+      ]
+    },
+    {
+      "id": "ua9-29a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Pada sore hari, Andi yang tingginya $160$ cm memiliki bayangan sepanjang $2$ m. Pada saat yang sama, bayangan sebuah pohon panjangnya $15$ m. Tinggi pohon itu (dalam meter) adalah ...",
+      "pembahasan": "UGVyYmFuZGluZ2FuIHRpbmdnaSBkYW4gYmF5YW5nYW4gc2FtYTogJFxmcmFjezF7LH02fXsyfSA9IFxmcmFje3R9ezE1fSQgc2VoaW5nZ2EgJHQgPSAxMiQgbS4=",
+      "kunci": [
+        "f5bf74d524e5ede5ec121064aa026a56267db93fd7d3160e7004f57eb1ce7aa8"
+      ]
+    },
+    {
+      "id": "ua9-29b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Pada saat yang sama (Andi tinggi $160$ cm, bayangannya $2$ m), sebuah gedung tingginya $30$ m. Panjang bayangan gedung (dalam meter) adalah ... (boleh ditulis desimal)",
+      "pembahasan": "JFxmcmFjezF7LH02fXsyfSA9IFxmcmFjezMwfXtifSQgc2VoaW5nZ2EgJGIgPSAzN3ssfTUkIG0u",
+      "kunci": [
+        "1c3a10b4b9772de464bc539016a146b4d60655f2efc2dc861eaf6d41267fad4a",
+        "0509079f8355d3a779566f8b67a6453aa59a710c7f51c5583e14a15131968d76"
+      ]
+    },
+    {
+      "id": "ua9-30a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah tabung berjari-jari $6$ cm berisi air setinggi $10$ cm. Ke dalam tabung dimasukkan bola-bola besi berjari-jari $3$ cm hingga tenggelam seluruhnya. Volume satu bola besi adalah $k\\pi$ cm$^3$. Nilai $k$ adalah ...",
+      "pembahasan": "JFYgPSBcZnJhY3s0fXszfVxwaSByXjMgPSBcZnJhY3s0fXszfVxwaSBcdGltZXMgMjcgPSAzNlxwaSQgY20kXjMkLg==",
+      "kunci": [
+        "a0af8185091d4ba6150e8d287a97ecdea777af4cec1a332fb0872b84f785b796"
+      ]
+    },
+    {
+      "id": "ua9-30b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah tabung berjari-jari $6$ cm berisi air. Ke dalam tabung dimasukkan sebuah bola besi berjari-jari $3$ cm hingga tenggelam seluruhnya. Kenaikan tinggi air (dalam cm) adalah ...",
+      "pembahasan": "Vm9sdW1lIGFpciB5YW5nIG5haWsgc2FtYSBkZW5nYW4gdm9sdW1lIGJvbGE6ICRccGkgXHRpbWVzIDZeMiBcdGltZXMgaCA9IDM2XHBpJCBzZWhpbmdnYSAkaCA9IDEkIGNtLg==",
+      "kunci": [
+        "2e70787faccf328aad8dda100cb36ca0671c53282d59a552c5a9004c1b4c2ee5"
+      ]
+    },
+    {
+      "id": "ua9-30c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah tabung berjari-jari $6$ cm berisi air setinggi $10$ cm. Ke dalamnya dimasukkan $3$ bola besi berjari-jari $3$ cm hingga tenggelam seluruhnya. Tinggi air sekarang (dalam cm) adalah ...",
+      "pembahasan": "U2V0aWFwIGJvbGEgbWVuYWlra2FuIGFpciAkMSQgY20sIHNlaGluZ2dhICQzJCBib2xhIG1lbmFpa2thbiAkMyQgY20uIFRpbmdnaSBhaXIgJDEwICsgMyA9IDEzJCBjbS4=",
+      "kunci": [
+        "b29e4e19eacebc7536fb58d2db5b768abc8798d7abc4e7f3a9fdf4565c0f04fb"
+      ]
+    }
+  ]
+}

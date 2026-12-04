@@ -1,0 +1,555 @@
+{
+  "meta": {
+    "kelas": 7,
+    "semester": 1,
+    "bab": "uas-ganjil",
+    "judul": "Latihan UAS Semester Ganjil",
+    "versi": "2026-12-04",
+    "sumber": "Latihan AAS Ganjil 2026/2027, disesuaikan dengan kisi-kisi AAS Matematika Kelas VII (bilangan bulat, perpangkatan, pecahan, bentuk aljabar)"
+  },
+  "terkunci": true,
+  "digembok": "2026-12-04",
+  "soal": [
+    {
+      "id": "ua7-01",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Pagi hari suhu di Dieng $-3^{\\circ}$C. Siang hari suhu naik $8^{\\circ}$C, lalu malam hari turun $10^{\\circ}$C dari suhu siang. Berapa suhu malam hari?",
+      "opsi": {
+        "a": "$-5^{\\circ}$C",
+        "b": "$5^{\\circ}$C",
+        "c": "$-1^{\\circ}$C",
+        "d": "$-15^{\\circ}$C"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JC0zICsgOCA9IDUkLCBsYWx1ICQ1IC0gMTAgPSAtNSQuIEphZGkgc3VodSBtYWxhbSBoYXJpICQtNV57XGNpcmN9JEMu",
+      "kunci": "2bb1937853192d40623d6acc3d600e5d0bc20c53910ca2902091966b370fcc76"
+    },
+    {
+      "id": "ua7-02",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $15 - (-7) + (-12)$ adalah ...",
+      "opsi": {
+        "a": "$34$",
+        "b": "$-4$",
+        "c": "$10$",
+        "d": "$20$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDE1IC0gKC03KSA9IDE1ICsgNyA9IDIyJCwgbGFsdSAkMjIgKyAoLTEyKSA9IDEwJC4=",
+      "kunci": "618a6bf2109024f2addf8792ebf6debd6f3e4c17154ac3fb79321840dfc03842"
+    },
+    {
+      "id": "ua7-03",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $-24 : (-6) + 5 \\times (-3)$ adalah ...",
+      "opsi": {
+        "a": "$19$",
+        "b": "$-11$",
+        "c": "$-27$",
+        "d": "$11$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "QmFnaSBkYW4ga2FsaSBkaWtlcmpha2FuIGxlYmloIGR1bHU6ICQtMjQgOiAoLTYpID0gNCQgZGFuICQ1IFx0aW1lcyAoLTMpID0gLTE1JC4gSmFkaSAkNCArICgtMTUpID0gLTExJC4=",
+      "kunci": "3254f8655f3fc7f30d0ce35005b79028f9f8d3d1a73fc5abbbadb975ac7e1aa4"
+    },
+    {
+      "id": "ua7-04",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah lomba terdiri dari $40$ soal. Jawaban benar mendapat skor $4$, salah $-2$, dan tidak dijawab $-1$. Sinta menjawab benar $30$ soal dan total skornya $105$. Berapa soal yang dijawab salah oleh Sinta?",
+      "opsi": {
+        "a": "$3$",
+        "b": "$5$",
+        "c": "$7$",
+        "d": "$10$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2tvciBkYXJpIHNvYWwgYmVuYXIgJDMwIFx0aW1lcyA0ID0gMTIwJCwgc2VoaW5nZ2Egc29hbCBzYWxhaCBkYW4ga29zb25nIG1lbWJlcmkgJDEwNSAtIDEyMCA9IC0xNSQuIEJhbnlha255YSBzb2FsIHNhbGFoICgkcyQpIGRhbiBrb3NvbmcgKCRrJCk6ICRzICsgayA9IDEwJCBkYW4gJDJzICsgayA9IDE1JC4gU2VsaXNpaG55YSAkcyA9IDUkLg==",
+      "kunci": "8a6cbcde286be9b2044675ffff3c808ec40a4f189630fdd162a2307b934c2a65"
+    },
+    {
+      "id": "ua7-05",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil kali tiga bilangan bulat berurutan adalah $-24$. Berapa jumlah ketiga bilangan itu?",
+      "opsi": {
+        "a": "$9$",
+        "b": "$-3$",
+        "c": "$-6$",
+        "d": "$-9$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "SGFzaWwga2FsaSBuZWdhdGlmIGRhcmkgdGlnYSBiaWxhbmdhbiBiZXJ1cnV0YW4gaGFueWEgbXVuZ2tpbiBiaWxhIGtldGlnYW55YSBuZWdhdGlmOiAkKC00KSBcdGltZXMgKC0zKSBcdGltZXMgKC0yKSA9IC0yNCQuIEp1bWxhaG55YSAkLTkkLg==",
+      "kunci": "7032023fa2d02ea24f97683e883f0de81f180f5b93f2093ff658cef0bdc19776"
+    },
+    {
+      "id": "ua7-06",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Jika $8 \\times 8 \\times 8 \\times 8$ ditulis sebagai perpangkatan dengan basis $2$, hasilnya ...",
+      "opsi": {
+        "a": "$2^{7}$",
+        "b": "$2^{8}$",
+        "c": "$2^{12}$",
+        "d": "$2^{32}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDggPSAyXjMkLCBzZWhpbmdnYSAkOF40ID0gKDJeMyleNCA9IDJeezEyfSQu",
+      "kunci": "bdeebed18051aef71ff5712d343559ada62ef1f4c29d1aa21fbc45e625e5a63c"
+    },
+    {
+      "id": "ua7-07",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk sederhana dari $(5^6 \\times 5^2) : 5^5$ adalah ...",
+      "opsi": {
+        "a": "$5^{3}$",
+        "b": "$5^{8}$",
+        "c": "$5^{13}$",
+        "d": "$5^{7}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDVeezYrMi01fSA9IDVeMyQu",
+      "kunci": "f1d449e1901993f2ca7ee191a9bf7991e3c8618596d959ae5231f1074eb8aa3f"
+    },
+    {
+      "id": "ua7-08",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Nilai dari $(-2)^4 - 2^4$ adalah ...",
+      "opsi": {
+        "a": "$-32$",
+        "b": "$-16$",
+        "c": "$32$",
+        "d": "$0$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JCgtMileNCA9IDE2JCAocGFuZ2thdCBnZW5hcCkgZGFuICQyXjQgPSAxNiQsIHNlaGluZ2dhIGhhc2lsbnlhICQwJC4=",
+      "kunci": "52c1148f2090b0c2466daf4e886fb234e3f7bf913bb2a398539c073425cec504"
+    },
+    {
+      "id": "ua7-09",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Nilai dari $3^{-2} + 3^{0}$ adalah ...",
+      "opsi": {
+        "a": "$-8$",
+        "b": "$1\\frac{1}{9}$",
+        "c": "$\\frac{1}{9}$",
+        "d": "$-5$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDNeey0yfSA9IFxmcmFjezF9ezl9JCBkYW4gJDNeMCA9IDEkLCBzZWhpbmdnYSBoYXNpbG55YSAkMVxmcmFjezF9ezl9JC4=",
+      "kunci": "4e3a364eaff6a123292a0be7ea5236402f69fcc3ba9ce642063554b4a209fbc0"
+    },
+    {
+      "id": "ua7-10",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Satu bakteri membelah diri menjadi $2$ setiap $15$ menit. Mula-mula ada $3$ bakteri. Berapa banyak bakteri setelah $2$ jam?",
+      "opsi": {
+        "a": "$48$",
+        "b": "$384$",
+        "c": "$768$",
+        "d": "$1.536$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDIkIGphbSAkPSAxMjAkIG1lbml0ICQ9IDgkIGthbGkgcGVtYmVsYWhhbi4gQmFueWFrIGJha3RlcmkgJDMgXHRpbWVzIDJeOCA9IDMgXHRpbWVzIDI1NiA9IDc2OCQu",
+      "kunci": "b65fead3cccb28bb23e5abcaf876fbd5528a899c49c75c7bf85ecb5b36c3dcb3"
+    },
+    {
+      "id": "ua7-11",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Di antara bilangan berikut, mana yang nilainya paling besar?",
+      "opsi": {
+        "a": "$0{,}7$",
+        "b": "$72\\%$",
+        "c": "$\\frac{5}{8}$",
+        "d": "$\\frac{3}{4}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "VWJhaCBrZSBkZXNpbWFsOiAkMHssfTckOyAkMHssfTcyJDsgJDB7LH02MjUkOyAkMHssfTc1JC4gWWFuZyB0ZXJiZXNhciBhZGFsYWggJFxmcmFjezN9ezR9JC4=",
+      "kunci": "65a224543fcbac131987d4cac1e020af5212e56d74a253c9be1239d060306849"
+    },
+    {
+      "id": "ua7-12",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Nilai $\\frac{2}{5} + 0{,}15$ jika dinyatakan dalam persen adalah ...",
+      "opsi": {
+        "a": "$17\\%$",
+        "b": "$55\\%$",
+        "c": "$0{,}55\\%$",
+        "d": "$42\\%$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JFxmcmFjezJ9ezV9ID0gMHssfTQkLCBzZWhpbmdnYSAkMHssfTQgKyAweyx9MTUgPSAweyx9NTUgPSA1NVwlJC4=",
+      "kunci": "8a6913c0f4794be91b858191c2a78885e228ab2f9ea90bf66c31f26cab495ce0"
+    },
+    {
+      "id": "ua7-13",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $2\\frac{1}{2} + 1\\frac{3}{4} - \\frac{3}{8}$ adalah ...",
+      "opsi": {
+        "a": "$3\\frac{7}{8}$",
+        "b": "$3\\frac{3}{8}$",
+        "c": "$4\\frac{1}{8}$",
+        "d": "$4\\frac{5}{8}$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2FtYWthbiBwZW55ZWJ1dCAkOCQ6ICRcZnJhY3syMH17OH0gKyBcZnJhY3sxNH17OH0gLSBcZnJhY3szfXs4fSA9IFxmcmFjezMxfXs4fSA9IDNcZnJhY3s3fXs4fSQu",
+      "kunci": "0094330e6056db78e98c5e01ba9bdc5e51027652ff3a1701b3490b401f3f783b"
+    },
+    {
+      "id": "ua7-14",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $0{,}25 \\times 2\\frac{2}{5} : \\frac{3}{5}$ adalah ...",
+      "opsi": {
+        "a": "$1$",
+        "b": "$\\frac{1}{4}$",
+        "c": "$\\frac{4}{25}$",
+        "d": "$2$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDB7LH0yNSBcdGltZXMgXGZyYWN7MTJ9ezV9ID0gXGZyYWN7MX17NH0gXHRpbWVzIFxmcmFjezEyfXs1fSA9IFxmcmFjezN9ezV9JCwgbGFsdSAkXGZyYWN7M317NX0gOiBcZnJhY3szfXs1fSA9IDEkLg==",
+      "kunci": "2b24fd5bb89b2979c018b95657f70fbcd398af9a4462081bd5268d760fadda65"
+    },
+    {
+      "id": "ua7-15",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Ibu mempunyai $3$ kg gula. Sebanyak $1\\frac{1}{4}$ kg dipakai untuk membuat kue, lalu $40\\%$ dari sisanya dipakai untuk membuat minuman. Berapa kg gula yang masih tersisa?",
+      "opsi": {
+        "a": "$0{,}7$ kg",
+        "b": "$0{,}55$ kg",
+        "c": "$1{,}05$ kg",
+        "d": "$1{,}75$ kg"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2lzYSBzZXRlbGFoIGt1ZSAkMyAtIDF7LH0yNSA9IDF7LH03NSQga2cuIE1pbnVtYW4gJDQwXCUgXHRpbWVzIDF7LH03NSA9IDB7LH03JCBrZy4gU2lzYSBha2hpciAkMXssfTc1IC0gMHssfTcgPSAxeyx9MDUkIGtnLg==",
+      "kunci": "fe89f97bf99a2fd4f243ab703a6b536acff1a4a4a27d642bece5a9852d7c773c"
+    },
+    {
+      "id": "ua7-16",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah tangki berisi air $\\frac{2}{5}$ bagian. Setelah ditambah $30$ liter, isinya menjadi $\\frac{7}{10}$ bagian. Berapa liter kapasitas tangki itu?",
+      "opsi": {
+        "a": "$60$",
+        "b": "$75$",
+        "c": "$90$",
+        "d": "$100$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "VGFtYmFoYW4gJFxmcmFjezd9ezEwfSAtIFxmcmFjezR9ezEwfSA9IFxmcmFjezN9ezEwfSQgYmFnaWFuICQ9IDMwJCBsaXRlciwgc2VoaW5nZ2EgJFxmcmFjezF9ezEwfSQgYmFnaWFuICQ9IDEwJCBsaXRlciBkYW4ga2FwYXNpdGFzbnlhICQxMDAkIGxpdGVyLg==",
+      "kunci": "b51c38a90ad0abb9cdfbba61999ae4850076915ff428decbc22703e77b2cff02"
+    },
+    {
+      "id": "ua7-17",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk $6p - 2q + 3 - p$ disederhanakan. Hasilnya memiliki banyak suku dan koefisien $p$ berturut-turut ...",
+      "opsi": {
+        "a": "$4$ suku, $6$",
+        "b": "$3$ suku, $5$",
+        "c": "$3$ suku, $6$",
+        "d": "$2$ suku, $5$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDZwIC0gcCA9IDVwJCwgc2VoaW5nZ2EgYmVudHVrbnlhICQ1cCAtIDJxICsgMyQ6ICQzJCBzdWt1IGRhbiBrb2VmaXNpZW4gJHAkIGFkYWxhaCAkNSQu",
+      "kunci": "230f4a83cd9eda1455c393cfc608dcc0d3334fe522a977b6a5186d26e593af7c"
+    },
+    {
+      "id": "ua7-18",
+      "level": 1,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Pasangan suku yang sejenis adalah ...",
+      "opsi": {
+        "a": "$4ab$ dan $4a$",
+        "b": "$2xy^2$ dan $2x^2y$",
+        "c": "$3x^2y$ dan $-5yx^2$",
+        "d": "$7m$ dan $7m^2$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U3VrdSBzZWplbmlzIG1lbWlsaWtpIHZhcmlhYmVsIGRhbiBwYW5na2F0IHlhbmcgc2FtYS4gJHl4XjIkIHNhbWEgZGVuZ2FuICR4XjJ5JCwgamFkaSAkM3heMnkkIGRhbiAkLTV5eF4yJCBzZWplbmlzLiBQYXNhbmdhbiBsYWluIHBhbmdrYXRueWEgYmVyYmVkYS4=",
+      "kunci": "fea5100c602510c851e21ece6eb4806b76ae8452ce43b89d942779839cd1b717"
+    },
+    {
+      "id": "ua7-19",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Bentuk sederhana dari $5x - 3y + 2 - 2x + 4y - 6$ adalah ...",
+      "opsi": {
+        "a": "$3x + y - 4$",
+        "b": "$3x - 7y - 4$",
+        "c": "$7x + y - 8$",
+        "d": "$3x + y + 8$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JCg1eCAtIDJ4KSArICgtM3kgKyA0eSkgKyAoMiAtIDYpID0gM3ggKyB5IC0gNCQu",
+      "kunci": "de2bd8b090af12f5d6217d850807738f42dc423fa6cbb84eeede0dc417071e64"
+    },
+    {
+      "id": "ua7-20",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil pengurangan $(3a - 2b + 5)$ dari $(7a + b - 1)$ adalah ...",
+      "opsi": {
+        "a": "$-4a - 3b + 6$",
+        "b": "$4a + 3b - 6$",
+        "c": "$4a - b + 4$",
+        "d": "$10a - b + 4$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JCg3YSArIGIgLSAxKSAtICgzYSAtIDJiICsgNSkgPSA3YSAtIDNhICsgYiArIDJiIC0gMSAtIDUgPSA0YSArIDNiIC0gNiQu",
+      "kunci": "4fbf9b048d91d1140a32c13a40462a5bfed6107851e68fd45e92d6718ba9ba98"
+    },
+    {
+      "id": "ua7-21",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $(2x + 3)(x - 4)$ adalah ...",
+      "opsi": {
+        "a": "$2x^2 - 12$",
+        "b": "$2x^2 + 5x - 12$",
+        "c": "$2x^2 - 5x - 12$",
+        "d": "$2x^2 - 11x - 12$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JDJ4XjIgLSA4eCArIDN4IC0gMTIgPSAyeF4yIC0gNXggLSAxMiQu",
+      "kunci": "b57663597a48ee3b9396b0667b90c4b636190699db93f5b2246634286722c684"
+    },
+    {
+      "id": "ua7-22",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Hasil dari $(18a^3 - 12a^2 + 6a) : 6a$ adalah ...",
+      "opsi": {
+        "a": "$3a^2 - 2a + 1$",
+        "b": "$3a^2 - 2a$",
+        "c": "$3a^3 - 2a^2 + a$",
+        "d": "$12a^2 - 6a$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2V0aWFwIHN1a3UgZGliYWdpICQ2YSQ6ICQzYV4yIC0gMmEgKyAxJC4gU3VrdSB0ZXJha2hpciAkNmEgOiA2YSA9IDEkLCBidWthbiBoaWxhbmcu",
+      "kunci": "6d33b7d5f5d667c1f6b7b0bf55e2757a544be6816ef9f40562af3be23a8f7efd"
+    },
+    {
+      "id": "ua7-23",
+      "level": 2,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Harga $1$ kg apel adalah $x$ rupiah dan $1$ kg jeruk adalah $y$ rupiah. Ibu membeli $3$ kg apel dan $2$ kg jeruk. Ayah membeli $1$ kg apel dan $4$ kg jeruk. Jika $x = $ Rp30.000 dan $y = $ Rp20.000, berapa total belanja mereka berdua?",
+      "opsi": {
+        "a": "Rp200.000",
+        "b": "Rp220.000",
+        "c": "Rp260.000",
+        "d": "Rp240.000"
+      },
+      "acakOpsi": true,
+      "pembahasan": "VG90YWwgJD0gKDN4ICsgMnkpICsgKHggKyA0eSkgPSA0eCArIDZ5ID0gNCgzMC4wMDApICsgNigyMC4wMDApID0gMTIwLjAwMCArIDEyMC4wMDAgPSAyNDAuMDAwJC4=",
+      "kunci": "68acb35e5c756403773a6fb0c3c408782beb91e68b0b3f82aa5560383d773547"
+    },
+    {
+      "id": "ua7-24",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Jika $x = -2$, nilai dari $3x^2 - 2x(x - 1)$ adalah ...",
+      "opsi": {
+        "a": "$-8$",
+        "b": "$16$",
+        "c": "$8$",
+        "d": "$0$"
+      },
+      "acakOpsi": true,
+      "pembahasan": "U2VkZXJoYW5ha2FuIGR1bHU6ICQzeF4yIC0gMnheMiArIDJ4ID0geF4yICsgMngkLiBVbnR1ayAkeCA9IC0yJDogJDQgLSA0ID0gMCQu",
+      "kunci": "e989c6ad0799c6d9bc55d46bc9aa605e7909083a4eb90c447bdf0df333cf5edd"
+    },
+    {
+      "id": "ua7-25",
+      "level": 3,
+      "tipe": "pg",
+      "aktif": true,
+      "pertanyaan": "Sebuah persegi panjang luasnya $(x^2 + 7x + 12)$ cm$^2$ dan panjangnya $(x + 4)$ cm. Jika $x = 5$, berapa keliling persegi panjang itu?",
+      "opsi": {
+        "a": "$34$ cm",
+        "b": "$17$ cm",
+        "c": "$36$ cm",
+        "d": "$72$ cm"
+      },
+      "acakOpsi": true,
+      "pembahasan": "JHheMiArIDd4ICsgMTIgPSAoeCArIDMpKHggKyA0KSQsIHNlaGluZ2dhIGxlYmFybnlhICQoeCArIDMpJCBjbS4gVW50dWsgJHggPSA1JDogcGFuamFuZyAkOSQgY20sIGxlYmFyICQ4JCBjbSwga2VsaWxpbmcgJDIoOSArIDgpID0gMzQkIGNtLg==",
+      "kunci": "44db2b178c40be5ef97beeb8c31f7b1c49fa17da8880eb7d0982304baaedf99f"
+    },
+    {
+      "id": "ua7-26a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah kapal selam berada $120$ m di bawah permukaan laut. Kapal itu naik $45$ m, lalu menyelam lagi sejauh dua kali jarak naiknya tadi. Posisi kapal selam sekarang terhadap permukaan laut (tulis dengan tanda negatif bila di bawah permukaan, dalam meter) adalah ...",
+      "pembahasan": "UG9zaXNpICQ9IC0xMjAgKyA0NSAtIDIgXHRpbWVzIDQ1ID0gLTEyMCArIDQ1IC0gOTAgPSAtMTY1JCBtLCB5YWl0dSAkMTY1JCBtIGRpIGJhd2FoIHBlcm11a2FhbiBsYXV0Lg==",
+      "kunci": [
+        "372c5691b9b5d6bf57f38ce2c19f35c36d1cab44a2869956cccc15ce0544bded"
+      ]
+    },
+    {
+      "id": "ua7-26b",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah helikopter terbang tepat di atas kapal selam pada soal sebelumnya (kapal berada di $-165$ m), pada ketinggian $35$ m di atas permukaan laut. Jarak helikopter ke kapal selam (dalam meter) adalah ...",
+      "pembahasan": "SmFyYWsgJD0gMzUgLSAoLTE2NSkgPSAzNSArIDE2NSA9IDIwMCQgbS4=",
+      "kunci": [
+        "0fbb0196c238dbef06d00439ca40891c4c811e857468ae5a689d6fed7fe1de81"
+      ]
+    },
+    {
+      "id": "ua7-27",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Dito menghitung $(2^3)^2 \\times 2^4$ dan mendapat $2^9$ karena menjumlahkan semua pangkat ($3 + 2 + 4$). Jawaban Dito keliru. Nilai yang benar dari $(2^3)^2 \\times 2^4$ adalah ...",
+      "pembahasan": "UGFuZ2thdCBkYXJpIHBhbmdrYXQgZGlrYWxpa2FuOiAkKDJeMyleMiA9IDJeNiQuIExhbHUgJDJeNiBcdGltZXMgMl40ID0gMl57MTB9ID0gMS4wMjQkLiBEaXRvIHNhbGFoIGthcmVuYSBtZW5qdW1sYWhrYW4gcGFuZ2thdCAkMyQgZGFuICQyJCwgcGFkYWhhbCBzZWhhcnVzbnlhIGRpa2FsaWthbi4=",
+      "kunci": [
+        "ad77f47d48115078c23842dfe9db59c6e1d696a83b1b86ecde2d31a3b0428aac",
+        "f8b056e225d68b60255dd2416d2fe826df55c7da7b7f499faa28a44de118cc8b"
+      ]
+    },
+    {
+      "id": "ua7-28a",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Uang saku Nadia dalam seminggu Rp60.000. Sebanyak $\\frac{1}{3}$ dipakai untuk makan dan $\\frac{1}{4}$ untuk transportasi. Dari sisanya, $40\\%$ ditabung dan sisanya lagi untuk jajan. Uang yang ditabung Nadia (dalam rupiah) adalah ...",
+      "pembahasan": "TWFrYW4gJFxmcmFjezF9ezN9IFx0aW1lcyA2MC4wMDAgPSAyMC4wMDAkIGRhbiB0cmFuc3BvcnRhc2kgJFxmcmFjezF9ezR9IFx0aW1lcyA2MC4wMDAgPSAxNS4wMDAkLiBTaXNhICQ2MC4wMDAgLSAzNS4wMDAgPSAyNS4wMDAkLiBEaXRhYnVuZyAkNDBcJSBcdGltZXMgMjUuMDAwID0gMTAuMDAwJC4=",
+      "kunci": [
+        "410cd0735f44f9a0847baabd1fc9e707ba9cc605eab5ddf4b8b469c38e3038e1"
+      ]
+    },
+    {
+      "id": "ua7-28b",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Pada soal Nadia sebelumnya (uang saku Rp60.000, makan $\\frac{1}{3}$, transportasi $\\frac{1}{4}$, lalu $40\\%$ dari sisanya ditabung), uang yang dipakai untuk jajan (dalam rupiah) adalah ...",
+      "pembahasan": "U2lzYSAkMjUuMDAwJCwgZGl0YWJ1bmcgJDEwLjAwMCQsIHNlaGluZ2dhIGphamFuICQyNS4wMDAgLSAxMC4wMDAgPSAxNS4wMDAkIChhdGF1ICQ2MFwlIFx0aW1lcyAyNS4wMDAkKS4=",
+      "kunci": [
+        "c4ad8bb9f0e65e2209b4c3516b1062c0d04ae0bd5225d59cb965fe6b7c6aa695"
+      ]
+    },
+    {
+      "id": "ua7-29a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah persegi panjang memiliki panjang $(2x + 5)$ cm dan lebar $(x - 1)$ cm. Kelilingnya dalam bentuk aljabar paling sederhana adalah ... cm. (Tulis tanpa spasi, pangkat dengan tanda ^.)",
+      "pembahasan": "JEsgPSAyKHAgKyBsKSA9IDIoMnggKyA1ICsgeCAtIDEpID0gMigzeCArIDQpID0gNnggKyA4JC4=",
+      "kunci": [
+        "eee3633f5c9e1fe98e248122f1155df7f652429abd39a59ee3d0efb33de15a71",
+        "c9c77df95119eb144020ce3280418c417c81d92bd073fb8dc9bb7fc72efab806"
+      ]
+    },
+    {
+      "id": "ua7-29b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Persegi panjang yang sama (panjang $(2x + 5)$ cm, lebar $(x - 1)$ cm) memiliki luas dalam bentuk aljabar paling sederhana ... cm$^2$. (Tulis tanpa spasi, pangkat dengan tanda ^, contoh $3x^2+5$ ditulis 3x^2+5.)",
+      "pembahasan": "JEwgPSAoMnggKyA1KSh4IC0gMSkgPSAyeF4yIC0gMnggKyA1eCAtIDUgPSAyeF4yICsgM3ggLSA1JC4=",
+      "kunci": [
+        "ab3949f2642f92df5dd036b88ea63348821b989f0e32ebd78bd1d986cabb7f74",
+        "f0626ffeaaa5fdbd88ef47fc19a79d9fc617f9521369c51bb286829baf87150c",
+        "cec2cf21226fda95d71ff68db8df5daa2be457eced74f484f5afe4373e0714b6",
+        "b948e9cb5d98d147bc92aba822ace098921b7f4c4352858ed63fa91a2bdab876",
+        "9a0acfc35fcf760493a8042d021ea7d31319507ea7e37730bcab5438dea77c62",
+        "b94d4b9de91d9dccce79e9410eb1def7fff7925768cbda08dd9b79eb42264887"
+      ]
+    },
+    {
+      "id": "ua7-29c",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Persegi panjang dengan panjang $(2x + 5)$ cm dan lebar $(x - 1)$ cm. Jika $x = 6$, kelilingnya (dalam cm) adalah ...",
+      "pembahasan": "UGFuamFuZyAkMTckIGNtIGRhbiBsZWJhciAkNSQgY20uIEtlbGlsaW5nICQyKDE3ICsgNSkgPSA0NCQgY20gKGNvY29rIGRlbmdhbiAkNnggKyA4ID0gNDQkKS4=",
+      "kunci": [
+        "a05f2e1f1b5a93aa3e35996ce94baab2f2c4783b5de2b870fd15b8ad5c55ebf6"
+      ]
+    },
+    {
+      "id": "ua7-29d",
+      "level": 2,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Persegi panjang dengan panjang $(2x + 5)$ cm dan lebar $(x - 1)$ cm. Jika $x = 6$, luasnya (dalam cm$^2$) adalah ...",
+      "pembahasan": "UGFuamFuZyAkMTckIGNtIGRhbiBsZWJhciAkNSQgY20uIEx1YXMgJDE3IFx0aW1lcyA1ID0gODUkIGNtJF4yJCAoY29jb2sgZGVuZ2FuICQyeF4yICsgM3ggLSA1ID0gNzIgKyAxOCAtIDUgPSA4NSQpLg==",
+      "kunci": [
+        "39cf57482bc8dd8f4ba51d61afa0c8b65f3ecab9d1ea8ef9a7364d2b276673a7"
+      ]
+    },
+    {
+      "id": "ua7-30a",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Sebuah kebun berbentuk persegi panjang dengan luas $(2x^2 + 10x)$ m$^2$ dan lebar $2x$ m. Panjang kebun dalam bentuk aljabar adalah ... m. (Tulis tanpa spasi.)",
+      "pembahasan": "UGFuamFuZyAkPSBcdGV4dHtsdWFzfSA6IFx0ZXh0e2xlYmFyfSA9ICgyeF4yICsgMTB4KSA6IDJ4ID0geCArIDUkLg==",
+      "kunci": [
+        "752ad0707e10f75dcf69ca183dcba4e25a8b7778da77f91b7d66859a5664ad82",
+        "cd4f8222d00ff697c9f20b1894e959f604e3010f8521e91a0648d58d0255645b"
+      ]
+    },
+    {
+      "id": "ua7-30b",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Kebun pada soal sebelumnya (luas $(2x^2 + 10x)$ m$^2$, lebar $2x$ m, panjang $(x + 5)$ m) memiliki keliling dalam bentuk aljabar ... m. (Tulis tanpa spasi.)",
+      "pembahasan": "JEsgPSAyKHAgKyBsKSA9IDIoeCArIDUgKyAyeCkgPSAyKDN4ICsgNSkgPSA2eCArIDEwJC4=",
+      "kunci": [
+        "ede86bda0489fd184a3ae889edb3243dc39f64efb5f6f0d1586c2f489f89cc6a",
+        "8fb90c24238ab91cb46608946c9b6de98b240321b5cf861a53b8027b71afd52d"
+      ]
+    },
+    {
+      "id": "ua7-30c",
+      "level": 3,
+      "tipe": "isian",
+      "aktif": true,
+      "pertanyaan": "Kebun pada soal sebelumnya (luas $(2x^2 + 10x)$ m$^2$, lebar $2x$ m, panjang $(x + 5)$ m). Jika lebar kebun $8$ m, luas kebun (dalam m$^2$) adalah ...",
+      "pembahasan": "JDJ4ID0gOCQgc2VoaW5nZ2EgJHggPSA0JC4gUGFuamFuZyAkNCArIDUgPSA5JCBtLCBsdWFzICQ5IFx0aW1lcyA4ID0gNzIkIG0kXjIkLg==",
+      "kunci": [
+        "326a9a49779695f7a4706be7abfb5e8dbc042a583cd195a0ffa281faa53c5f96"
+      ]
+    }
+  ]
+}

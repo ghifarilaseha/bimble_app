@@ -34,9 +34,12 @@
   </div>
 
   <div class="pesan info">
-    Tidak masuk kelas hari Sabtu, 14 November 2026? Catatan papan tulis dan soalnya ada di
-    tab <a href="#catatan" id="keCatatan"><strong>Catatan kelas 14 Nov</strong></a>
-    pada bagian <em>Aturannya</em>.
+    Tidak masuk kelas? Catatan papan tulis dan soalnya ada di tab <strong>Catatan kelas</strong>
+    pada bagian <em>Aturannya</em>:
+    <a href="#catatan-28nov" class="keCatatan" data-hari="28"><strong>Sabtu, 28 November</strong></a>
+    (diskon, pajak, membandingkan toko) dan
+    <a href="#catatan-14nov" class="keCatatan" data-hari="14"><strong>Sabtu, 14 November</strong></a>
+    (untung dan rugi).
   </div>
 
   <!-- ---------- 2. Pemantik ---------- -->
@@ -232,7 +235,116 @@
     </div>
   </section>
 
-  <section data-tab="Catatan kelas 14 Nov" id="catatan" hidden>
+  <section data-tab="Catatan kelas" id="catatan" hidden>
+    <div class="tab" id="pilihCatatan" role="tablist">
+      <button type="button" role="tab" data-hari="28" aria-selected="true">Sabtu, 28 Nov</button>
+      <button type="button" role="tab" data-hari="14" aria-selected="false">Sabtu, 14 Nov</button>
+    </div>
+
+    <div id="catatan28">
+    <h3>Catatan kelas Sabtu, 28 November 2026</h3>
+    <p class="kecil samar">
+      Lanjutan diskon: mencari persen diskon, pajak sesudah diskon, diskon bertingkat, dan
+      membandingkan toko. Baca pengantarnya dulu, kerjakan 5 soal pemanasan, lalu coba
+      5 soal dari papan tulis di buku tulismu.
+    </p>
+
+    <div class="kartu">
+      <h3 class="rapat">1. Diskon: dua angka yang berbeda</h3>
+      <p class="tengah">$$\text{Diskon} = \%\text{diskon} \times \text{harga awal}$$</p>
+      <p class="tengah">$$\text{Harga bayar} = \text{harga awal} - \text{diskon}$$</p>
+      <p class="kecil samar" style="margin:.4rem 0 0">
+        Baca pertanyaannya: yang ditanya besar diskonnya, atau harga yang harus dibayar?
+      </p>
+    </div>
+
+    <div class="kartu">
+      <h3 class="rapat">2. Pengantar: mencari persen diskon</h3>
+      <p>
+        Kadang yang diketahui justru harga awal dan harga bayarnya. Cari dulu rupiah
+        diskonnya, baru ubah ke persen — selalu dibagi <strong>harga awal</strong>.
+      </p>
+      <p class="tengah">$$\%\text{diskon} = \frac{\text{harga awal} - \text{harga bayar}}{\text{harga awal}} \times 100\%$$</p>
+      <p><strong>Contoh.</strong> Harga awal Rp200.000, dibayar Rp180.000.</p>
+      <ul style="margin:0">
+        <li>Diskon $= 200.000 - 180.000 = $ Rp20.000</li>
+        <li>$\%$ diskon $= \frac{20.000}{200.000} \times 100\% = \frac{1}{10} \times 100\% = 10\%$</li>
+      </ul>
+    </div>
+
+    <div class="kartu">
+      <h3 class="rapat">3. Pengantar: diskon dulu, baru pajak</h3>
+      <p>
+        <strong>Pajak</strong> adalah tambahan yang dibayar kepada negara. Di toko biasanya
+        disebut PPN; di soal papan tulis besarnya $11\%$. Pajak <strong>menambah</strong>, diskon
+        <strong>mengurangi</strong>. Urutannya: potong diskon dulu, lalu pajak dihitung
+        dari harga <em>sesudah</em> diskon.
+      </p>
+      <p><strong>Contoh.</strong> Kaos Rp100.000, diskon $10\%$, pajak $11\%$.</p>
+      <ul style="margin:0">
+        <li>Sesudah diskon: $100.000 - 10.000 = $ Rp90.000</li>
+        <li>Pajak $= \frac{11}{100} \times 90.000 = $ Rp9.900</li>
+        <li>Yang dibayar $= 90.000 + 9.900 = $ Rp99.900</li>
+      </ul>
+      <p class="kecil samar" style="margin:.6rem 0 0">
+        Yang sering keliru: pajaknya dihitung dari harga awal Rp100.000.
+      </p>
+    </div>
+
+    <div class="kartu">
+      <h3 class="rapat">4. Pengantar: diskon "20% + 10%" bukan 30%</h3>
+      <p>
+        Diskon kedua dihitung dari harga yang <em>sudah</em> dipotong diskon pertama,
+        jadi potongannya makin kecil.
+      </p>
+      <p><strong>Contoh.</strong> Barang Rp100.000, diskon $20\% + 10\%$.</p>
+      <ul style="margin:0">
+        <li>Diskon pertama: $100.000 - 20.000 = $ Rp80.000</li>
+        <li>Diskon kedua $10\%$ dari Rp80.000 $=$ Rp8.000, jadi $80.000 - 8.000 = $ Rp72.000</li>
+        <li>Diskon $30\%$ langsung: Rp70.000. Lebih murah Rp2.000.</li>
+      </ul>
+      <p class="kecil samar" style="margin:.6rem 0 0">
+        Mau mencoba angka lain? Pakai kalkulator di tab <em>Diskon</em>.
+      </p>
+    </div>
+
+    <div class="kartu">
+      <h3 class="rapat">5. Pengantar: membandingkan toko</h3>
+      <p>
+        Jangan hanya melihat persennya. Hitung <strong>harga bayar</strong> tiap toko, lalu
+        bandingkan rupiahnya. Diskon besar untuk barang yang mahal lebih terasa daripada
+        diskon besar untuk barang yang murah.
+      </p>
+    </div>
+
+    <h3>Pemanasan: 5 soal</h3>
+    <p class="kecil samar">Langsung dicek di sini. Hasilnya tidak dikirim dan tidak masuk nilai.</p>
+    <div id="catatan28Pemanasan"></div>
+
+    <h3>Soal dari papan tulis</h3>
+    <p class="kecil samar">Kerjakan dulu di buku tulis, baru buka langkahnya satu per satu.</p>
+    <div id="catatan28Papan"></div>
+
+    <div class="kartu">
+      <h3 class="rapat">Tabel untuk soal 5</h3>
+      <p>Di keempat toko, harga awal <strong>baju Rp80.000</strong> dan <strong>celana Rp100.000</strong>. Diskon tiap toko:</p>
+      <div class="tabel-gulir">
+        <table>
+          <thead>
+            <tr><th>Toko</th><th>Baju</th><th>Celana</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Jaya</td><td>25%</td><td>10%</td></tr>
+            <tr><td>Andini Busana</td><td>20%</td><td>15%</td></tr>
+            <tr><td>Selaras</td><td>15%</td><td>20%</td></tr>
+            <tr><td>Bagus Fashion</td><td>10%</td><td>25%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    </div>
+
+    <div id="catatan14" hidden>
     <h3>Catatan kelas Sabtu, 14 November 2026</h3>
     <p class="kecil samar">
       Ringkasan papan tulis hari ini. Untuk yang tidak masuk: baca ringkasannya, kerjakan
@@ -276,6 +388,7 @@
     <h3>Soal dari papan tulis</h3>
     <p class="kecil samar">Kerjakan dulu di buku tulis, baru buka langkahnya satu per satu.</p>
     <div id="catatanPapan"></div>
+    </div>
   </section>
 
   <!-- ---------- 5. Contoh bertahap ---------- -->
@@ -601,21 +714,166 @@
     n.textContent = n.textContent.replace(/^Contoh/, 'Soal');
   });
 
-  /* Tautan ...#catatan (dan pemberitahuan di atas) langsung membuka tab ini. */
-  function bukaCatatan() {
+  /* ---------- 4f. Catatan kelas 28 November ---------- */
+
+  CekPaham.buat(document.getElementById('catatan28Pemanasan'), {
+    soal: [
+      {
+        id: 'aritsos-catatan28-1', level: 1, tipe: 'isian',
+        pertanyaan: 'Sepatu seharga Rp200.000 mendapat diskon $10\\%$. Berapa harga yang harus dibayar?',
+        petunjuk: 'Tulis angkanya saja, boleh tanpa Rp',
+        jawaban: ['180000'],
+        salahUmum: [
+          { jawaban: ['20000'], umpan: 'Itu besar diskonnya. Yang ditanya harga yang dibayar: harga awal dikurangi diskon.' },
+          { jawaban: ['190000'], umpan: 'Sepertinya diskonnya dianggap Rp10.000. Diskon $10\\%$ berarti $\\frac{10}{100}$ dari Rp200.000.' }
+        ],
+        bahas: 'Diskon $= \\frac{10}{100} \\times 200.000 = $ Rp20.000, jadi yang dibayar $200.000 - 20.000 = $ Rp180.000.'
+      },
+      {
+        id: 'aritsos-catatan28-2', level: 1, tipe: 'isian',
+        pertanyaan: 'Harga awal sebuah tas Rp50.000, tetapi Nisa hanya membayar Rp40.000. Berapa persen diskonnya?',
+        petunjuk: 'Tulis angkanya saja, tanpa tanda %',
+        jawaban: ['20', '20%'],
+        salahUmum: [
+          { jawaban: ['10000'], umpan: 'Rp10.000 itu besar diskon dalam rupiah. Ubah ke persen: bagi dengan harga awal, kali $100\\%$.' },
+          { jawaban: ['25', '25%'], umpan: 'Sepertinya dibagi harga bayar Rp40.000. Persen diskon selalu dibagi harga awal Rp50.000.' }
+        ],
+        bahas: 'Diskon $= 50.000 - 40.000 = $ Rp10.000. Persennya $\\frac{10.000}{50.000} \\times 100\\% = \\frac{1}{5} \\times 100\\% = 20\\%$.'
+      },
+      {
+        id: 'aritsos-catatan28-3', level: 1, tipe: 'pg',
+        pertanyaan: 'Barang seharga Rp100.000 mendapat diskon $20\\% + 10\\%$. Harga yang dibayar adalah ...',
+        opsi: { a: 'Rp70.000', b: 'Rp72.000', c: 'Rp80.000', d: 'Rp90.000' },
+        kunci: 'b',
+        umpan: {
+          a: 'Diskonnya dijumlah jadi $30\\%$. Diskon kedua dihitung dari harga sesudah diskon pertama.',
+          c: 'Itu baru diskon pertama. Masih ada diskon $10\\%$ dari Rp80.000.',
+          d: 'Itu hanya diskon $10\\%$. Diskon $20\\%$ dipotong lebih dulu.'
+        },
+        bahas: '$100.000 - 20.000 = $ Rp80.000, lalu $10\\%$ dari Rp80.000 $=$ Rp8.000, jadi $80.000 - 8.000 = $ Rp72.000.'
+      },
+      {
+        id: 'aritsos-catatan28-4', level: 2, tipe: 'isian',
+        pertanyaan: 'Kaos seharga Rp100.000 didiskon $20\\%$, lalu dikenai pajak $10\\%$. Berapa yang harus dibayar?',
+        petunjuk: 'Tulis angkanya saja, boleh tanpa Rp',
+        jawaban: ['88000'],
+        salahUmum: [
+          { jawaban: ['90000'], umpan: 'Diskonnya sudah benar. Pajaknya dihitung dari harga sesudah diskon: $10\\%$ dari Rp80.000.' },
+          { jawaban: ['80000'], umpan: 'Diskonnya sudah benar, tetapi pajaknya belum ditambahkan.' },
+          { jawaban: ['72000'], umpan: 'Pajak tidak mengurangi harga. Pajak ditambahkan ke harga sesudah diskon.' }
+        ],
+        bahas: 'Sesudah diskon: $100.000 - 20.000 = $ Rp80.000. Pajak $= \\frac{10}{100} \\times 80.000 = $ Rp8.000. Dibayar $80.000 + 8.000 = $ Rp88.000.'
+      },
+      {
+        id: 'aritsos-catatan28-5', level: 2, tipe: 'pg',
+        pertanyaan: 'Toko P menjual tas Rp40.000 dengan diskon $25\\%$. Toko Q menjual tas yang sama Rp32.000 dengan diskon $10\\%$. Mana yang lebih murah?',
+        opsi: { a: 'Toko P, karena diskonnya lebih besar', b: 'Toko Q', c: 'Sama saja' },
+        kunci: 'b',
+        umpan: {
+          a: 'Persennya memang lebih besar, tapi dihitung dari harga yang berbeda. Toko P: Rp30.000, Toko Q: Rp28.800.',
+          c: 'Coba hitung harga bayar keduanya. Toko P: $40.000 - 10.000$, Toko Q: $32.000 - 3.200$.'
+        },
+        bahas: 'Toko P: $40.000 - 10.000 = $ Rp30.000. Toko Q: $32.000 - 3.200 = $ Rp28.800. Toko Q lebih murah Rp1.200.'
+      }
+    ]
+  });
+
+  Materi.contoh(document.getElementById('catatan28Papan'), [
+    {
+      judul: 'Rice cooker Budi',
+      soal: 'Budi mendapat diskon $15\\%$ untuk pembelian rice cooker seharga Rp420.000. ' +
+        'Berapa yang harus dibayar Budi?',
+      langkah: [
+        'Besar diskon: $\\frac{15}{100} \\times 420.000 = 15 \\times 4.200 = $ Rp63.000',
+        'Harga bayar $= 420.000 - 63.000 = $ Rp357.000',
+        'Cara cepat: Budi membayar $100\\% - 15\\% = 85\\%$ harga, yaitu $\\frac{85}{100} \\times 420.000 = $ Rp357.000'
+      ]
+    },
+    {
+      judul: 'TV Joko',
+      soal: 'Joko membeli TV seharga Rp5.000.000, tetapi ia hanya diminta membayar Rp4.850.000. ' +
+        'Berapa diskon yang didapat Joko?',
+      langkah: [
+        'Diskon dalam rupiah $= 5.000.000 - 4.850.000 = $ Rp150.000',
+        'Persen diskon $= \\frac{150.000}{5.000.000} \\times 100\\% = \\frac{15}{500} \\times 100\\% = 3\\%$',
+        'Jadi Joko mendapat diskon Rp150.000, atau $3\\%$.'
+      ]
+    },
+    {
+      judul: 'Sepatu Rina dan pajak',
+      soal: 'Rina membeli sepatu seharga Rp400.000 dengan diskon $25\\%$. Pajak pembeliannya $11\\%$. ' +
+        'Berapa yang harus dibayar Rina?',
+      langkah: [
+        'Diskon: $\\frac{25}{100} \\times 400.000 = $ Rp100.000, jadi harga sesudah diskon $= $ Rp300.000',
+        'Pajak dihitung dari harga sesudah diskon: $\\frac{11}{100} \\times 300.000 = 11 \\times 3.000 = $ Rp33.000',
+        'Yang dibayar $= 300.000 + 33.000 = $ Rp333.000'
+      ]
+    },
+    {
+      judul: 'Tas di toko A dan B',
+      soal: 'Harga tas di toko A dan B sama, Rp250.000. Toko A memberi diskon $20\\% + 10\\%$, ' +
+        'toko B diskon $30\\%$. Berapa selisih harga akhir tas di kedua toko?',
+      langkah: [
+        'Toko A, diskon pertama: $\\frac{20}{100} \\times 250.000 = $ Rp50.000, sisa Rp200.000',
+        'Toko A, diskon kedua dari Rp200.000: $\\frac{10}{100} \\times 200.000 = $ Rp20.000, harga akhir Rp180.000',
+        'Toko B: $\\frac{30}{100} \\times 250.000 = $ Rp75.000, harga akhir $250.000 - 75.000 = $ Rp175.000',
+        'Selisih $= 180.000 - 175.000 = $ Rp5.000. Toko B lebih murah.'
+      ]
+    },
+    {
+      judul: 'Empat toko baju',
+      soal: 'Perhatikan tabel di bawah. Toko manakah yang paling murah jika ingin membeli ' +
+        '1 baju dan 1 celana?',
+      langkah: [
+        'Jaya: baju $80.000 - 20.000 = 60.000$, celana $100.000 - 10.000 = 90.000$. Total Rp150.000',
+        'Andini Busana: baju $80.000 - 16.000 = 64.000$, celana $100.000 - 15.000 = 85.000$. Total Rp149.000',
+        'Selaras: baju $80.000 - 12.000 = 68.000$, celana $100.000 - 20.000 = 80.000$. Total Rp148.000',
+        'Bagus Fashion: baju $80.000 - 8.000 = 72.000$, celana $100.000 - 25.000 = 75.000$. Total Rp147.000',
+        'Paling murah Bagus Fashion. Diskon terbesarnya jatuh pada celana, barang yang lebih mahal.'
+      ]
+    }
+  ]);
+  Array.prototype.forEach.call(document.querySelectorAll('#catatan28Papan .nomor'), function (n) {
+    n.textContent = n.textContent.replace(/^Contoh/, 'Soal');
+  });
+
+  /* Pilihan tanggal di dalam tab Catatan kelas. Yang terbaru tampil lebih dulu. */
+  var tombolHari = Array.prototype.slice.call(document.querySelectorAll('#pilihCatatan button'));
+  function pilihHari(hari) {
+    tombolHari.forEach(function (b) {
+      var ini = b.getAttribute('data-hari') === hari;
+      b.setAttribute('aria-selected', ini ? 'true' : 'false');
+      document.getElementById('catatan' + b.getAttribute('data-hari')).hidden = !ini;
+    });
+  }
+  tombolHari.forEach(function (b) {
+    b.addEventListener('click', function () { pilihHari(b.getAttribute('data-hari')); });
+  });
+
+  /* Tautan ...#catatan-28nov dan ...#catatan-14nov (juga #catatan lama, yang
+     dulu dibagikan untuk 14 Nov) langsung membuka tab dan tanggalnya. */
+  function bukaCatatan(hari) {
     var semua = Array.prototype.slice.call(document.querySelectorAll('section[data-tab]'));
     var i = semua.indexOf(document.getElementById('catatan'));
     var tombol = document.getElementById('tabMateri').children[i];
     if (tombol) tombol.click();
+    pilihHari(hari);
     /* Sisakan ruang untuk kepala halaman yang menempel di atas. */
     var atas = document.getElementById('tabMateri').getBoundingClientRect().top + window.pageYOffset;
     window.scrollTo(0, atas - 70);
   }
-  document.getElementById('keCatatan').addEventListener('click', function (ev) {
-    ev.preventDefault();
-    bukaCatatan();
+  Array.prototype.forEach.call(document.querySelectorAll('.keCatatan'), function (a) {
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      bukaCatatan(a.getAttribute('data-hari'));
+    });
   });
-  if (location.hash === '#catatan') bukaCatatan();
+  function dariHash() {
+    if (location.hash === '#catatan-28nov') bukaCatatan('28');
+    else if (location.hash === '#catatan-14nov' || location.hash === '#catatan') bukaCatatan('14');
+  }
+  window.addEventListener('hashchange', dariHash);
+  dariHash();
 
   /* ---------- 5. Contoh bertahap ---------- */
 
